@@ -1,0 +1,3031 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>DYNAMO | خطة إنقاذ الفصل الأول</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    color-scheme: dark;
+    --gold: #f7c85a;
+    --text: #f2f7ff;
+    --muted: #c3b6d1;
+    --ink: #292137;
+    --green: #1e8b66;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--text);
+    font-family: 'Cairo', Tahoma, Arial, sans-serif;
+    line-height: 1.75;
+    background-color: #0a0810;
+    background-image:
+        radial-gradient(ellipse at 4% 5%, #4d216655 0%, transparent 48%),
+        radial-gradient(ellipse at 100% 48%, #72501d33 0%, transparent 48%),
+        radial-gradient(circle, #b0c5f336 0.65px, transparent 1.3px),
+        radial-gradient(circle, #89bbf020 0.9px, transparent 1.6px);
+    background-size:
+        100% 100%,
+        100% 100%,
+        83px 113px,
+        157px 137px;
+    background-position:
+        0 0,
+        0 0,
+        18px 20px,
+        49px 71px;
+}
+
+main {
+    max-width: 1110px;
+    margin: auto;
+    padding: 20px 26px 58px;
+}
+
+button,
+input,
+select,
+a,
+summary {
+    font: inherit;
+}
+
+button,
+a,
+summary,
+input[type="checkbox"],
+select {
+    cursor: pointer;
+}
+
+button {
+    border: 0;
+    font-weight: 800;
+    border-radius: 12px;
+    padding: 11px 17px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+a,
+input,
+select,
+summary {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #e5ba51;
+    outline-offset: 3px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0 20px;
+    border-bottom: 1px solid #4b3858;
+}
+
+.brand {
+    color: #f8ce67;
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-shadow: 0 0 18px #e9b64b45;
+}
+
+.brand small {
+    display: block;
+    color: #b4c9df;
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    line-height: 1.3;
+    text-shadow: none;
+}
+
+.back {
+    padding: 8px 16px;
+    border: 1px solid #574368;
+    background: #281e38;
+    border-radius: 12px;
+    color: #f3e8ff;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.back:hover {
+    background: #2b4261;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero {
+    isolation: isolate;
+    position: relative;
+    text-align: center;
+    padding: 58px 20px 45px;
+    overflow: hidden;
+}
+
+.hero::before {
+    position: absolute;
+    z-index: -1;
+    content: '';
+    width: 530px;
+    height: 530px;
+    max-width: 110vw;
+    max-height: 110vw;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 1px solid #eac15c22;
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 36px #c2924e09,
+        0 0 0 72px #a16ed00a,
+        0 0 100px #b77d2118 inset;
+    pointer-events: none;
+}
+
+.eyebrow {
+    display: inline-flex;
+    gap: 7px;
+    align-items: center;
+    background: #251b31;
+    border: 1px solid #685332;
+    border-radius: 30px;
+    padding: 7px 16px;
+    color: #f4d386;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.hero h1 {
+    font-size: clamp(31px, 5vw, 53px);
+    line-height: 1.3;
+    margin: 15px 0;
+    font-weight: 900;
+    letter-spacing: -0.9px;
+    text-wrap: balance;
+}
+
+.hero h1 span {
+    color: #ffd66d;
+    text-shadow: 0 0 32px #f1b74535;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #b9c9db;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.hero-meta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    margin: 26px 0 0;
+    color: #becfe1;
+    font-size: 13px;
+}
+
+.hero-meta b {
+    font-weight: 900;
+    color: #ffd66d;
+    font-size: 17px;
+}
+
+.hero-meta span + span {
+    border-inline-start: 1px solid #344b62;
+    padding-inline-start: 20px;
+}
+
+/* =========================
+   PANELS
+========================= */
+
+.panel {
+    background: linear-gradient(135deg, #21132ef7, #110d1df7);
+    border: 1px solid #49354d;
+    border-radius: 22px;
+    padding: 28px;
+    margin: 0 0 24px;
+    box-shadow: 0 16px 48px #0003;
+    scroll-margin: 16px;
+}
+
+#setup {
+    border-bottom: 3px solid #eac15c;
+}
+
+h2 {
+    font-size: 23px;
+    font-weight: 900;
+    line-height: 1.5;
+    margin: 0 0 14px;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 8px 0 16px;
+}
+
+/* =========================
+   CUSTOM STUDY PLAN
+========================= */
+
+.custom-plan {
+    margin: 12px 0 0;
+    padding: 20px;
+    background: #1c1429;
+    border: 1px solid #594264;
+    border-radius: 17px;
+}
+
+.custom-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.custom-field {
+    display: block;
+    padding: 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: #e9ddf5;
+}
+
+.datebox {
+    display: block;
+    margin: 0;
+    padding: 0;
+    background: none;
+    border: 0;
+}
+
+input[type="date"],
+.custom-field select {
+    display: block;
+    width: 100%;
+    margin-top: 7px;
+    color-scheme: dark;
+    color: #f0f7ff;
+    background: #100b1a;
+    border: 1px solid #69516c;
+    border-radius: 10px;
+    padding: 10px 13px;
+    max-width: 100%;
+    font-weight: 700;
+}
+
+#dayChoices {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.day-choice {
+    background: #130e20;
+    border: 1px solid #53415e;
+    color: #d4c6e2;
+    padding: 11px 4px;
+    min-width: 0;
+    font-size: 13px;
+}
+
+.day-choice[aria-pressed="true"] {
+    background: #503b24;
+    border: 1px solid #f4c85c;
+    color: #ffe5a0;
+    box-shadow: inset 0 -2px #eac15c;
+}
+
+.custom-summary {
+    background: #103d3b66;
+    border: 1px solid #31766a66;
+    border-radius: 11px;
+    padding: 12px;
+    color: #8ceac7;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.jump {
+    display: inline-block;
+    background: linear-gradient(115deg, #ffe784, #e9ad36);
+    color: #211507;
+    padding: 13px 19px;
+    margin-top: 12px;
+    font-weight: 900;
+    box-shadow: 0 4px 22px #3799ee2c;
+}
+
+.jump:hover {
+    filter: brightness(1.12);
+}
+
+/* =========================
+   LESSON CATALOG
+========================= */
+
+#catalogWrap {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #35465a;
+}
+
+#catalogWrap h3 {
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+#catalogWrap > .muted {
+    color: #d0dded;
+    font-size: 14px;
+}
+
+#catalog {
+    display: grid;
+    gap: 10px;
+}
+
+#catalog details {
+    color: var(--ink);
+    margin: 0;
+    background: #fff;
+    border: 1px solid #dbe5ef;
+    border-radius: 14px;
+    padding: 15px;
+    color-scheme: light;
+}
+
+#catalog details details {
+    background: #faf8fd;
+    margin: 9px 0;
+    border: 1px solid #e5ddef;
+}
+
+#catalog details summary {
+    color: #432e61;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.secondary {
+    background: #281e38;
+    color: #f3e8ff;
+    border: 1px solid #574368;
+    font-size: 13px;
+}
+
+.secondary:hover {
+    filter: brightness(1.12);
+}
+
+#catalog .secondary {
+    background: #f0eafb;
+    color: #4a316c;
+    border-color: #e0d5f0;
+}
+
+/* =========================
+   PROGRESS DASHBOARD
+========================= */
+
+#dashboard {
+    border-top: 2px solid #efc663;
+}
+
+.progresshead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.progresshead strong {
+    font-weight: 900;
+    font-size: 38px;
+    color: #f9d36c;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
+}
+
+progress {
+    appearance: none;
+    width: 100%;
+    height: 13px;
+    border: 0;
+    border-radius: 50px;
+    overflow: hidden;
+    background: #493653;
+}
+
+progress::-webkit-progress-bar {
+    background: #493653;
+}
+
+progress::-webkit-progress-value {
+    background: linear-gradient(90deg, #e2a536, #ffe888);
+    border-radius: 50px;
+}
+
+progress::-moz-progress-bar {
+    background: linear-gradient(90deg, #e2a536, #ffe888);
+    border-radius: 50px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 19px 0;
+}
+
+.stat {
+    padding: 15px;
+    background: #251a35;
+    border: 1px solid #4b3759;
+    color: #a9bfd8;
+    border-radius: 13px;
+    font-size: 13px;
+    font-weight: 700;
+    min-width: 0;
+}
+
+.stat b {
+    display: block;
+    color: #fff;
+    font-size: 20px;
+    margin-top: 5px;
+    line-height: 1.5;
+    font-weight: 900;
+    overflow-wrap: anywhere;
+}
+
+.stat:first-child b {
+    color: #f9d36c;
+}
+
+.stat:nth-child(3) b,
+.stat:nth-child(4) b {
+    color: #f8ce76;
+}
+
+.save {
+    color: #8de0bd;
+    font-size: 12px;
+}
+
+.warning:not(:empty) {
+    background: #eeaa2920;
+    border: 1px solid #d59a4866;
+    color: #ffe0a2;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 14px;
+}
+
+.notice-success {
+    background: #14382f;
+    border: 1px solid #386a55;
+    color: #a9eac7;
+    padding: 13px;
+    border-radius: 12px;
+}
+
+.tabs {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-top: 16px;
+}
+
+.tabs a {
+    padding: 10px 15px;
+    border: 1px solid #574368;
+    background: #281e38;
+    color: #f3e8ff;
+    font-weight: 800;
+    font-size: 13px;
+    border-radius: 10px;
+}
+
+.tabs a:hover {
+    background: #254b6d;
+}
+
+/* =========================
+   STUDY SCHEDULE
+========================= */
+
+#schedulePanel,
+#reviewPanel {
+    background: linear-gradient(145deg, #130d20, #1a1029);
+    border: 1px solid #493650;
+}
+
+.week {
+    margin: 25px 0 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.week > h2 {
+    grid-column: 1 / -1;
+    color: #f7e3b1;
+    font-size: 16px;
+    border-bottom: 1px solid #614968;
+    padding: 0 0 10px;
+    margin: 0;
+}
+
+.day {
+    color-scheme: light;
+    color: var(--ink);
+    background: #fff;
+    border: 1px solid #d9e5ef;
+    border-radius: 15px;
+    padding: 17px;
+    min-width: 0;
+    box-shadow: 0 4px 15px #0002;
+}
+
+.day.next {
+    grid-column: 1 / -1;
+    background: #fff;
+    border: 2px solid #e8b94e;
+    box-shadow: 0 0 23px #3eb4ff25;
+}
+
+.day h3 {
+    color: #493366;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.day-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.pill {
+    display: inline-block;
+    color: #456781;
+    font-size: 12px;
+    font-weight: 700;
+    background: #eaf2f9;
+    border-radius: 7px;
+    padding: 3px 8px;
+    margin-top: 7px;
+    margin-bottom: 6px;
+}
+
+.today-tag {
+    display: inline-block;
+    background: #fff4d4;
+    color: #795213;
+    border: 1px solid #ecd08a;
+    border-radius: 8px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 900;
+    margin: 0 0 9px;
+}
+
+/* =========================
+   WHITE CHECKBOXES
+========================= */
+
+.day label,
+#catalog label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 13px 3px;
+    color: #292137;
+    font-size: 15px;
+    font-weight: 600;
+    border-bottom: 1px solid #e6edf4;
+    cursor: pointer;
+    line-height: 1.6;
+}
+
+#catalog label {
+    line-height: 1.9;
+}
+
+.day label:last-child,
+#catalog label:last-child {
+    border-bottom: 0;
+}
+
+.day label:hover,
+#catalog label:hover {
+    background: #f2f7fc;
+    border-radius: 7px;
+}
+
+.day label span,
+#catalog label span {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.day input[type="checkbox"],
+#catalog input[type="checkbox"] {
+    appearance: none;
+    display: grid;
+    place-content: center;
+    flex-shrink: 0;
+    width: 23px;
+    height: 23px;
+    margin: 1px 0 0;
+    background: #fff;
+    border: 2px solid #8ba8bf;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.day input[type="checkbox"]:checked,
+#catalog input[type="checkbox"]:checked {
+    background: #fff;
+    border-color: #1e9671;
+}
+
+.day input[type="checkbox"]:checked::after,
+#catalog input[type="checkbox"]:checked::after {
+    content: '✓';
+    color: #148660;
+    font: bold 21px/1 Arial;
+}
+
+.day label:has(input:checked) span,
+#catalog label:has(input:checked) span {
+    color: #197554;
+    text-decoration: line-through;
+}
+
+#catalog label:has(input:checked) span {
+    font-weight: 500;
+}
+
+.day .unit-label {
+    display: block;
+    font-size: 11px;
+    color: #665778;
+    font-weight: 600;
+    margin-top: 4px;
+    text-decoration: none;
+}
+
+.day .muted {
+    color: #5a718a;
+}
+
+#schedule > .day {
+    margin-top: 15px;
+}
+
+/* =========================
+   COMPLETED LESSONS
+========================= */
+
+.history {
+    margin-top: 22px;
+    color: #ddd0ec;
+}
+
+.history summary {
+    cursor: pointer;
+    font-weight: 800;
+}
+
+.history .day {
+    margin-top: 12px;
+}
+
+/* =========================
+   REVIEW PLAN
+========================= */
+
+#review {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 19px;
+}
+
+#review .day {
+    border-top: 3px solid #d1a64b;
+}
+
+#review .day label {
+    border-bottom: 0;
+}
+
+.success-message {
+    color: #a2f0d0;
+    background: #10463577;
+    border: 1px solid #357c6177;
+    border-radius: 13px;
+    padding: 18px;
+    text-align: center;
+    font-weight: 800;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+    color: #bdb0ca;
+    font-size: 12px;
+    padding: 8px 4px 0;
+}
+
+.reset {
+    background: #191c2e;
+    color: #ffc3c6;
+    border: 1px solid #774b5c;
+    font-size: 12px;
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 720px) {
+
+    main {
+        padding: 13px 12px 35px;
+    }
+
+    .top {
+        padding: 7px 0 15px;
+    }
+
+    .brand {
+        font-size: 20px;
+    }
+
+    .back {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+    .hero {
+        padding: 37px 8px 31px;
+    }
+
+    .hero h1 {
+        font-size: clamp(28px, 7vw, 40px);
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    .hero-meta {
+        gap: 9px 12px;
+        font-size: 12px;
+        margin-top: 20px;
+    }
+
+    .hero-meta span + span {
+        padding-inline-start: 12px;
+    }
+
+    .hero-meta b {
+        font-size: 15px;
+    }
+
+    .panel {
+        padding: 16px;
+        border-radius: 18px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .stat {
+        padding: 12px;
+    }
+
+    .stat b {
+        font-size: 18px;
+    }
+
+    .custom-plan {
+        padding: 13px;
+    }
+
+    .custom-grid {
+        gap: 9px;
+    }
+
+    .custom-field {
+        font-size: 12px;
+    }
+
+    .custom-field select {
+        font-size: 13px;
+        padding: 9px 6px;
+    }
+
+    #dayChoices {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .week,
+    #review {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .day {
+        padding: 14px;
+    }
+
+    .day label,
+    #catalog label {
+        font-size: 14px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .muted {
+        font-size: 13px;
+    }
+
+    .day h3 {
+        font-size: 17px;
+    }
+
+    .progresshead strong {
+        font-size: 31px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .custom-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-meta span + span {
+        padding-inline-start: 8px;
+    }
+
+    .jump {
+        width: 100%;
+    }
+
+    .stats {
+        gap: 7px;
+    }
+
+    .stat b {
+        font-size: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<main>
+
+<!-- HEADER -->
+
+<div class="top">
+
+    <div class="brand" dir="ltr">
+        DYNAMO
+        <small>PHYSICS • 2009</small>
+    </div>
+
+    <a class="back" href="./index.html">
+        العودة للحقيبة ↗
+    </a>
+
+</div>
+
+<!-- HERO -->
+
+<header class="hero">
+
+    <div class="eyebrow">
+        ⚡ توجيهي 2009 | الأستاذ خالد مقدادي
+    </div>
+
+    <h1>
+        خطة إنقاذ <span>الفصل الأول</span>
+    </h1>
+
+    <p>
+        وين ما كنت واصل بالفيزياء، حدد وقتك والحصص اللي خلصتها،
+        وخلي خطتك ترتب لك الطريق للختم والمراجعة.
+    </p>
+
+    <div class="hero-meta">
+
+        <span>
+            <b id="heroTotal">73</b> حصة
+        </span>
+
+        <span>
+            <b>4</b> وحدات
+        </span>
+
+        <span>
+            <b>7</b> أيام مراجعة
+        </span>
+
+    </div>
+
+</header>
+
+<!-- CUSTOM PLAN -->
+
+<section class="panel" id="setup">
+
+    <h2>خصص خطتك الدراسية</h2>
+
+    <div class="custom-plan">
+
+        <div class="custom-grid">
+
+            <label class="custom-field datebox" for="start">
+
+                تاريخ بداية الدراسة
+
+                <input type="date" id="start">
+
+            </label>
+
+            <label class="custom-field" for="dailyLimit">
+
+                كم حصة بتقدر تنجز باليوم؟
+
+                <select id="dailyLimit">
+
+                    <option value="1">حصة واحدة</option>
+                    <option value="2">حصتين</option>
+                    <option value="3">3 حصص</option>
+                    <option value="4">4 حصص</option>
+
+                </select>
+
+            </label>
+
+        </div>
+
+        <h3 style="margin-top: 20px">
+            أي أيام بتناسبك للدراسة؟
+        </h3>
+
+        <p class="muted">
+            اختار أيام الأسبوع اللي بتقدر تدرس فيها.
+            الأيام الذهبية هي أيام الدراسة.
+        </p>
+
+        <div
+            id="dayChoices"
+            role="group"
+            aria-label="أيام الدراسة"
+        ></div>
+
+        <p
+            class="custom-summary"
+            id="customSummary"
+            aria-live="polite"
+        ></p>
+
+    </div>
+
+    <!-- COMPLETED LESSONS CATALOG -->
+
+    <div id="catalogWrap">
+
+        <h3>حدد الحصص اللي أنجزتها مسبقًا</h3>
+
+        <p class="muted">
+            افتح الوحدة والدرس وحط صح على الحصص المنجزة فقط.
+            إذا لسا ما بلشت، اترك الحصص بدون تحديد.
+            إذا مخلص وحدة كاملة مع أسئلتها، اضغط تحديد الكل.
+        </p>
+
+        <div id="catalog"></div>
+
+        <button
+            type="button"
+            class="jump"
+            id="apply"
+        >
+            اعرض خطتي الشخصية ←
+        </button>
+
+    </div>
+
+</section>
+
+<!-- DASHBOARD -->
+
+<section class="panel" id="dashboard">
+
+    <div class="progresshead">
+
+        <h2>إنجازك لحد الآن</h2>
+
+        <strong id="percent">0%</strong>
+
+    </div>
+
+    <progress
+        id="bar"
+        max="73"
+        value="0"
+        aria-label="نسبة إنجاز حصص المادة"
+    ></progress>
+
+    <div class="stats">
+
+        <div class="stat">
+            الحصص المنجزة
+            <b id="count">0 / 73</b>
+        </div>
+
+        <div class="stat">
+            الحصص المتبقية
+            <b id="left">73</b>
+        </div>
+
+        <div class="stat">
+            موعد ختم المادة
+            <b id="finish">—</b>
+        </div>
+
+        <div class="stat">
+            نهاية المراجعة
+            <b id="end">—</b>
+        </div>
+
+    </div>
+
+    <div
+        class="save"
+        id="notice"
+        role="status"
+    ></div>
+
+    <p class="warning" id="warning"></p>
+
+    <div class="tabs">
+
+        <a href="#schedulePanel">
+            جدول الدراسة
+        </a>
+
+        <a href="#reviewPanel">
+            جدول المراجعة
+        </a>
+
+        <a href="#setup">
+            تعديل الخطة
+        </a>
+
+    </div>
+
+</section>
+
+<!-- STUDY SCHEDULE -->
+
+<section class="panel" id="schedulePanel">
+
+    <h2>📋 جدول الدراسة الشخصي</h2>
+
+    <p class="muted" id="scheduleRules"></p>
+
+    <div id="schedule"></div>
+
+    <div id="history"></div>
+
+</section>
+
+<!-- REVIEW SCHEDULE -->
+
+<section class="panel" id="reviewPanel">
+
+    <h2>🎯 خطة المراجعة الشاملة</h2>
+
+    <p class="muted">
+
+        سبعة أيام متتالية بعد الختم، تشمل الوحدات الأربع
+        والتدريب والاختبارات.
+        تقدر تأشر كل يوم بعد ما تنهيه.
+
+    </p>
+
+    <p class="muted" id="reviewProgress"></p>
+
+    <div id="review"></div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <span>
+        DYNAMO © الأستاذ خالد مقدادي
+        <br>
+        خطتك محفوظة على نفس الجهاز والمتصفح.
+    </span>
+
+    <button
+        type="button"
+        class="reset"
+        id="reset"
+    >
+        إعادة ضبط الخطة
+    </button>
+
+</footer>
+
+</main>
+
+<script>
+
+"use strict";
+
+/* ==========================================
+   جميع حصص الفصل الأول - 73 حصة
+========================================== */
+
+const units = [
+
+    /* ======================================
+       الوحدة الأولى - 17 حصة
+    ====================================== */
+
+    {
+        name: "الزخم الخطي والتصادمات",
+
+        groups: [
+
+            [
+                "الدرس الأول: الزخم الخطي والدفع وحفظ الزخم",
+
+                2,
+
+                [
+                    "الزخم الخطي – الجزء الأول",
+
+                    "الزخم الخطي والدفع – الجزء الثاني",
+
+                    "ملاحظات مهمة ورسم بياني على الزخم الخطي والدفع",
+
+                    "حل أسئلة على الزخم الخطي والدفع – الجزء الأول",
+
+                    "حل أسئلة على الزخم الخطي والدفع – الجزء الثاني",
+
+                    "قانون حفظ الزخم",
+
+                    "قانون حفظ الزخم الخطي – الجزء الثاني",
+
+                    "حل أسئلة على حفظ الزخم الخطي"
+                ]
+            ],
+
+            [
+                "الدرس الثاني: التصادمات",
+
+                10,
+
+                [
+                    "التصادمات",
+
+                    "التصادم المرن",
+
+                    "حل أسئلة على التصادم المرن",
+
+                    "التصادم غير المرن وعديم المرونة",
+
+                    "حل أسئلة على التصادم غير المرن وعديم المرونة"
+                ]
+            ],
+
+            [
+                "حل الأسئلة والمراجعة",
+
+                15,
+
+                [
+                    "حل أسئلة الوحدة – الزخم الخطي والتصادمات",
+
+                    "حل أسئلة كتاب الأنشطة والتمارين – الوحدة الأولى",
+
+                    "اللمة الحلوة – الوحدة الأولى (الزخم الخطي والتصادمات)",
+
+                    "حل ورقة عمل الزخم الخطي والتصادمات"
+                ]
+            ]
+        ]
+    },
+
+    /* ======================================
+       الوحدة الثانية - 17 حصة
+    ====================================== */
+
+    {
+        name: "الحركة الدورانية",
+
+        groups: [
+
+            [
+                "الدرس الأول",
+
+                1,
+
+                [
+                    "عناصر الحركة الدورانية",
+
+                    "العزم",
+
+                    "حل أسئلة على العزم",
+
+                    "محصلة العزم",
+
+                    "الاتزان",
+
+                    "حل أسئلة على الاتزان",
+
+                    "مركز الكتلة",
+
+                    "حل أسئلة على مركز الكتلة"
+                ]
+            ],
+
+            [
+                "الدرس الثاني",
+
+                9,
+
+                [
+                    "ديناميكا الحركة الدورانية",
+
+                    "عزم القصور الذاتي",
+
+                    "حل أسئلة على القصور الذاتي"
+                ]
+            ],
+
+            [
+                "الدرس الثالث",
+
+                12,
+
+                [
+                    "الطاقة الحركية الدورانية والزخم الزاوي",
+
+                    "حفظ الزخم الزاوي"
+                ]
+            ],
+
+            [
+                "حل الأسئلة والمراجعة",
+
+                14,
+
+                [
+                    "مراجعة الوحدة الثانية – الحركة الدورانية",
+
+                    "حل أسئلة الوحدة الثانية – الحركة الدورانية",
+
+                    "حل أسئلة كتاب الأنشطة والتمارين – الحركة الدورانية",
+
+                    "حل ورقة عمل الوحدة الثانية – الحركة الدورانية"
+                ]
+            ]
+        ]
+    },
+
+    /* ======================================
+       الوحدة الثالثة - 22 حصة
+    ====================================== */
+
+    {
+        name: "الكهرباء السكونية",
+
+        groups: [
+
+            [
+                "الدرس الأول: المجال الكهربائي",
+
+                1,
+
+                [
+                    "مقدمة المجال الكهربائي – هام جدًا",
+
+                    "التدفق الكهربائي",
+
+                    "قانون غاوس",
+
+                    "حساب المجال الكهربائي الناشئ عن موصل كروي مشحون",
+
+                    "المجال الكهربائي الناشئ عن صفيحة رقيقة وعن صفيحتين متوازيتين",
+
+                    "حركة جسم مشحون داخل مجال منتظم",
+
+                    "حل ورقة عمل المجال الكهربائي"
+                ]
+            ],
+
+            [
+                "الدرس الثاني: الجهد الكهربائي",
+
+                8,
+
+                [
+                    "الجهد الكهربائي",
+
+                    "حساب فرق الجهد داخل مجال منتظم",
+
+                    "حل أسئلة حساب فرق الجهد داخل مجال منتظم",
+
+                    "جهد موصل كروي مشحون",
+
+                    "سطوح تساوي الجهد",
+
+                    "حل ورقة عمل الجهد الكهربائي"
+                ]
+            ],
+
+            [
+                "الدرس الثالث: المواسع الكهربائي",
+
+                14,
+
+                [
+                    "المواسعة الكهربائية – الجزء الأول",
+
+                    "المواسع الكهربائي – الجزء الثاني",
+
+                    "حل أسئلة على المواسع الكهربائي"
+                ]
+            ],
+
+            [
+                "حل الأسئلة والمراجعة",
+
+                17,
+
+                [
+                    "مراجعة الدرس الأول – المجال الكهربائي",
+
+                    "مراجعة الدرس الثاني – الجهد الكهربائي",
+
+                    "مراجعة الدرس الثالث – المواسع الكهربائي",
+
+                    "حل ورقة عمل الكهرباء السكونية",
+
+                    "حل أسئلة الوحدة الثالثة – الكهرباء السكونية",
+
+                    "حل أسئلة التمارين والأنشطة"
+                ]
+            ]
+        ]
+    },
+
+    /* ======================================
+       الوحدة الرابعة - 17 حصة
+    ====================================== */
+
+    {
+        name: "التيار الكهربائي",
+
+        groups: [
+
+            [
+                "الدرس الأول: التيار والمقاومة الكهربائية",
+
+                1,
+
+                [
+                    "التيار الكهربائي",
+
+                    "المقاومة الكهربائية",
+
+                    "حل أسئلة على المقاومة والتيار الكهربائي",
+
+                    "القوى الدافعة الكهربائية"
+                ]
+            ],
+
+            [
+                "الدرس الثاني: الدارات الكهربائية",
+
+                5,
+
+                [
+                    "التمثيل البياني للتغيرات في الجهد عبر عناصر الدارة",
+
+                    "توصيل المقاومات",
+
+                    "الدارة البسيطة",
+
+                    "ملاحظات مهمة على الدارة البسيطة",
+
+                    "القدرة الكهربائية",
+
+                    "الطاقة الكهربائية"
+                ]
+            ],
+
+            [
+                "الدرس الثالث: قانونا كيرتشوف",
+
+                11,
+
+                [
+                    "قانونا كيرتشوف",
+
+                    "حل أسئلة على قانوني كيرتشوف",
+
+                    "حل أسئلة إضافية على كيرتشوف"
+                ]
+            ],
+
+            [
+                "حل الأسئلة والمراجعة",
+
+                14,
+
+                [
+                    "حل أسئلة الوحدة الرابعة – التيار الكهربائي",
+
+                    "حل كتاب الأنشطة والتمارين",
+
+                    "حل ورقة عمل التيارات الكهربائية",
+
+                    "مراجعة الوحدة الرابعة"
+                ]
+            ]
+        ]
+    }
+
+];
+
+/* ==========================================
+   خطة المراجعة - 7 أيام
+========================================== */
+
+const reviewNames = [
+
+    "مراجعة الوحدة الأولى – الزخم الخطي والتصادمات وحل مسائل متنوعة",
+
+    "مراجعة الوحدة الثانية – الحركة الدورانية وحل مسائل العزم والاتزان",
+
+    "مراجعة الكهرباء السكونية – المجال والجهد الكهربائي",
+
+    "مراجعة الكهرباء السكونية – المواسع الكهربائي وحل مسائل الوحدة",
+
+    "مراجعة الوحدة الرابعة – التيار الكهربائي والدارات وقانونا كيرتشوف",
+
+    "حل اختبار شامل للفصل الأول وتصحيح الإجابات وتحديد نقاط الضعف",
+
+    "مراجعة الأخطاء والقوانين والأفكار المهمة وحل أسئلة متنوعة"
+
+];
+
+/* ==========================================
+   تجهيز الحصص
+========================================== */
+
+const tasks = units.flatMap(
+
+    (unit, unitIndex) => unit.groups.flatMap(
+
+        ([group, start, names], groupIndex) => names.map(
+
+            (title, index) => ({
+
+                id: "u" + (unitIndex + 1) + "-" + (start + index),
+
+                title: title,
+
+                unit: unit.name,
+
+                ui: unitIndex,
+
+                gi: groupIndex,
+
+                num: start + index,
+
+                group: group
+
+            })
+
+        )
+
+    )
+
+);
+
+/* ==========================================
+   إعدادات الخطة
+========================================== */
+
+const KEY = "dynamo-smart-2009-v1";
+
+const DEADLINE = "2027-01-19";
+
+const dayNames = [
+
+    "الأحد",
+
+    "الاثنين",
+
+    "الثلاثاء",
+
+    "الأربعاء",
+
+    "الخميس",
+
+    "الجمعة",
+
+    "السبت"
+
+];
+
+const dayOrder = [6, 0, 1, 2, 3, 4, 5];
+
+const $ = id => document.getElementById(id);
+
+/* ==========================================
+   التعامل مع التواريخ
+========================================== */
+
+function date(s) {
+
+    return new Date(s + "T12:00:00");
+
+}
+
+function iso(d) {
+
+    return [
+
+        d.getFullYear(),
+
+        String(d.getMonth() + 1).padStart(2, "0"),
+
+        String(d.getDate()).padStart(2, "0")
+
+    ].join("-");
+
+}
+
+function today() {
+
+    const parts = new Intl.DateTimeFormat(
+
+        "en-CA",
+
+        {
+
+            timeZone: "Asia/Amman",
+
+            year: "numeric",
+
+            month: "2-digit",
+
+            day: "2-digit"
+
+        }
+
+    ).formatToParts(new Date());
+
+    return ["year", "month", "day"]
+
+        .map(type => parts.find(p => p.type === type).value)
+
+        .join("-");
+
+}
+
+function add(s, n) {
+
+    const d = date(s);
+
+    d.setDate(d.getDate() + n);
+
+    return iso(d);
+
+}
+
+function fmt(s) {
+
+    if (!s) return "—";
+
+    const d = date(s);
+
+    return dayNames[d.getDay()] + " " +
+
+        d.getDate() + "/" +
+
+        (d.getMonth() + 1) + "/" +
+
+        d.getFullYear();
+
+}
+
+function valid(s) {
+
+    return typeof s === "string" &&
+
+        /^\d{4}-\d{2}-\d{2}$/.test(s) &&
+
+        !isNaN(date(s).getTime()) &&
+
+        iso(date(s)) === s;
+
+}
+
+/* ==========================================
+   الإعدادات الافتراضية
+========================================== */
+
+function defaults() {
+
+    return {
+
+        start: today(),
+
+        limit: 2,
+
+        days: [6, 0, 1, 2, 3, 4],
+
+        done: {},
+
+        reviews: {},
+
+        reviewAnchor: null
+
+    };
+
+}
+
+let state = defaults();
+
+let storageOK = true;
+
+/* ==========================================
+   استرجاع تقدم الطالب
+========================================== */
+
+try {
+
+    const raw = JSON.parse(
+
+        localStorage.getItem(KEY) || "null"
+
+    );
+
+    if (raw && typeof raw === "object") {
+
+        if (valid(raw.start)) {
+
+            state.start = raw.start;
+
+        }
+
+        if (valid(raw.reviewAnchor)) {
+
+            state.reviewAnchor = raw.reviewAnchor;
+
+        }
+
+        if ([1, 2, 3, 4].includes(raw.limit)) {
+
+            state.limit = raw.limit;
+
+        }
+
+        if (Array.isArray(raw.days)) {
+
+            const days = [
+
+                ...new Set(
+
+                    raw.days.filter(
+
+                        d => Number.isInteger(d) && d >= 0 && d <= 6
+
+                    )
+
+                )
+
+            ];
+
+            if (days.length) {
+
+                state.days = days;
+
+            }
+
+        }
+
+        for (const task of tasks) {
+
+            const value = raw.done?.[task.id];
+
+            if (value === true || valid(value)) {
+
+                state.done[task.id] = value;
+
+            }
+
+        }
+
+        for (let i = 0; i < 7; i++) {
+
+            if (raw.reviews?.[i] === true) {
+
+                state.reviews[i] = true;
+
+            }
+
+        }
+
+    }
+
+} catch (error) {
+
+    storageOK = false;
+
+}
+
+/* ==========================================
+   حفظ تقدم الطالب
+========================================== */
+
+function save() {
+
+    try {
+
+        localStorage.setItem(
+
+            KEY,
+
+            JSON.stringify(state)
+
+        );
+
+        storageOK = true;
+
+    } catch (error) {
+
+        storageOK = false;
+
+    }
+
+}
+
+/* ==========================================
+   إنشاء عناصر الصفحة
+========================================== */
+
+function el(tag, text, className) {
+
+    const node = document.createElement(tag);
+
+    if (text !== undefined && text !== null) {
+
+        node.textContent = text;
+
+    }
+
+    if (className) {
+
+        node.className = className;
+
+    }
+
+    return node;
+
+}
+
+function btn(text, fn, className = "secondary") {
+
+    const button = el(
+
+        "button",
+
+        text,
+
+        className
+
+    );
+
+    button.type = "button";
+
+    button.addEventListener("click", fn);
+
+    return button;
+
+}
+
+/* ==========================================
+   تحديد الحصص المنجزة
+========================================== */
+
+function done(task) {
+
+    return Boolean(state.done[task.id]);
+
+}
+
+function mark(list, on, source) {
+
+    for (const task of list) {
+
+        if (on) {
+
+            if (!done(task)) {
+
+                state.done[task.id] =
+
+                    source === "schedule"
+
+                        ? today()
+
+                        : true;
+
+            }
+
+        } else {
+
+            delete state.done[task.id];
+
+        }
+
+    }
+
+    save();
+
+    render();
+
+}
+
+/* ==========================================
+   إنشاء مربعات التشييك
+========================================== */
+
+function checkbox(task, where) {
+
+    const label = el("label");
+
+    const input = el("input");
+
+    input.type = "checkbox";
+
+    input.checked = done(task);
+
+    input.dataset.task = task.id;
+
+    input.dataset.where = where;
+
+    input.addEventListener("change", () => {
+
+        mark(
+
+            [task],
+
+            input.checked,
+
+            where
+
+        );
+
+    });
+
+    const content = el(
+
+        "span",
+
+        task.title
+
+    );
+
+    if (where !== "catalog") {
+
+        content.append(
+
+            el(
+
+                "small",
+
+                task.unit + " • الحصة " + task.num,
+
+                "unit-label"
+
+            )
+
+        );
+
+    }
+
+    label.append(input, content);
+
+    return label;
+
+}
+
+/* ==========================================
+   القوائم القابلة للفتح والإغلاق
+========================================== */
+
+function detail(key, title, opened) {
+
+    const node = el("details");
+
+    node.dataset.key = key;
+
+    node.open = opened.has(key);
+
+    node.append(
+
+        el("summary", title)
+
+    );
+
+    return node;
+
+}
+
+function bulk(node, list) {
+
+    const row = el(
+
+        "div",
+
+        null,
+
+        "actions"
+
+    );
+
+    row.append(
+
+        btn(
+
+            "تحديد الكل",
+
+            () => mark(list, true, "catalog")
+
+        ),
+
+        btn(
+
+            "إلغاء التحديد",
+
+            () => mark(list, false, "catalog")
+
+        )
+
+    );
+
+    node.append(row);
+
+}
+
+/* ==========================================
+   عرض قائمة الوحدات والدروس
+========================================== */
+
+function renderCatalog() {
+
+    const root = $("catalog");
+
+    const opened = new Set(
+
+        [...root.querySelectorAll("details[open]")]
+
+            .map(d => d.dataset.key)
+
+    );
+
+    const active = document.activeElement;
+
+    const focused = active?.dataset.where === "catalog"
+
+        ? active.dataset.task
+
+        : null;
+
+    root.replaceChildren();
+
+    units.forEach((unit, unitIndex) => {
+
+        const list = tasks.filter(
+
+            task => task.ui === unitIndex
+
+        );
+
+        const unitNumber = [
+
+            "الأولى",
+
+            "الثانية",
+
+            "الثالثة",
+
+            "الرابعة"
+
+        ][unitIndex];
+
+        const unitDetails = detail(
+
+            "u" + unitIndex,
+
+            "الوحدة " + unitNumber + ": " +
+
+                unit.name + " • " +
+
+                list.filter(done).length +
+
+                " / " +
+
+                list.length,
+
+            opened
+
+        );
+
+        bulk(unitDetails, list);
+
+        unit.groups.forEach(([name], groupIndex) => {
+
+            const subset = list.filter(
+
+                task => task.gi === groupIndex
+
+            );
+
+            const groupDetails = detail(
+
+                "g" + unitIndex + "-" + groupIndex,
+
+                name + " • " +
+
+                    subset.filter(done).length +
+
+                    " / " +
+
+                    subset.length,
+
+                opened
+
+            );
+
+            bulk(groupDetails, subset);
+
+            subset.forEach(task => {
+
+                groupDetails.append(
+
+                    checkbox(task, "catalog")
+
+                );
+
+            });
+
+            unitDetails.append(groupDetails);
+
+        });
+
+        root.append(unitDetails);
+
+    });
+
+    if (focused) {
+
+        root.querySelector(
+
+            'input[data-task="' + focused + '"]'
+
+        )?.focus({
+
+            preventScroll: true
+
+        });
+
+    }
+
+}
+
+/* ==========================================
+   عرض إعدادات الطالب وأيام الدراسة
+========================================== */
+
+function renderPrefs() {
+
+    $("start").value = state.start;
+
+    $("dailyLimit").value = state.limit;
+
+    const root = $("dayChoices");
+
+    const focused = document.activeElement?.dataset.day;
+
+    root.replaceChildren();
+
+    for (const day of dayOrder) {
+
+        const button = btn(
+
+            dayNames[day],
+
+            () => {
+
+                const chosen = state.days.includes(day);
+
+                if (chosen && state.days.length === 1) {
+
+                    $("customSummary").textContent =
+
+                        "لازم تختار يوم دراسة واحد على الأقل.";
+
+                    return;
+
+                }
+
+                state.days = chosen
+
+                    ? state.days.filter(x => x !== day)
+
+                    : [...state.days, day];
+
+                save();
+
+                render();
+
+            },
+
+            "day-choice"
+
+        );
+
+        button.dataset.day = day;
+
+        button.setAttribute(
+
+            "aria-pressed",
+
+            String(state.days.includes(day))
+
+        );
+
+        root.append(button);
+
+    }
+
+    if (focused !== undefined) {
+
+        root.querySelector(
+
+            '[data-day="' + focused + '"]'
+
+        )?.focus({
+
+            preventScroll: true
+
+        });
+
+    }
+
+    $("customSummary").textContent =
+
+        state.days.length +
+
+        " أيام دراسة بالأسبوع × " +
+
+        state.limit +
+
+        " حصة باليوم = " +
+
+        state.days.length * state.limit +
+
+        " حصة بالأسبوع كحد أقصى.";
+
+}
+
+/* ==========================================
+   حساب الخطة الدراسية تلقائيًا
+========================================== */
+
+function calculate() {
+
+    const current = today();
+
+    const base = state.start > current
+
+        ? state.start
+
+        : current;
+
+    const pending = tasks.filter(
+
+        task => !done(task)
+
+    );
+
+    const rows = [];
+
+    const logged = tasks.filter(
+
+        task => typeof state.done[task.id] === "string"
+
+    );
+
+    let day = base;
+
+    const completedToday = logged.filter(
+
+        task => state.done[task.id] === current
+
+    );
+
+    /* توزيع الحصص المتبقية على أيام الدراسة */
+
+    while (pending.length) {
+
+        if (state.days.includes(date(day).getDay())) {
+
+            const capacity = Math.max(
+
+                0,
+
+                state.limit -
+
+                (
+
+                    day === current
+
+                        ? completedToday.length
+
+                        : 0
+
+                )
+
+            );
+
+            const list = pending.splice(
+
+                0,
+
+                capacity
+
+            );
+
+            if (list.length) {
+
+                rows.push({
+
+                    day: day,
+
+                    list: list
+
+                });
+
+            }
+
+        }
+
+        day = add(day, 1);
+
+    }
+
+    /* آخر يوم أنجز فيه الطالب حصة */
+
+    const lastLogged = logged
+
+        .map(task => state.done[task.id])
+
+        .sort()
+
+        .at(-1);
+
+    /* حساب تاريخ الختم */
+
+    const finish = rows.length
+
+        ? rows.at(-1).day
+
+        : (lastLogged || null);
+
+    /* تثبيت تاريخ المراجعة بعد الختم */
+
+    if (rows.length && state.reviewAnchor) {
+
+        state.reviewAnchor = null;
+
+        save();
+
+    }
+
+    if (!rows.length && !state.reviewAnchor) {
+
+        state.reviewAnchor = lastLogged
+
+            ? [
+
+                state.start,
+
+                add(lastLogged, 1)
+
+            ].sort().at(-1)
+
+            : base;
+
+        save();
+
+    }
+
+    const reviewStart = rows.length
+
+        ? add(finish, 1)
+
+        : state.reviewAnchor;
+
+    return {
+
+        rows: rows,
+
+        finish: finish,
+
+        reviewStart: reviewStart,
+
+        reviewEnd: add(reviewStart, 6),
+
+        logged: logged
+
+    };
+
+}
+
+/* ==========================================
+   إنشاء بطاقة يوم دراسي
+========================================== */
+
+function dayCard(
+
+    day,
+
+    list,
+
+    highlight = false,
+
+    completed = false
+
+) {
+
+    const card = el(
+
+        "article",
+
+        null,
+
+        "day" + (highlight ? " next" : "")
+
+    );
+
+    if (highlight) {
+
+        card.append(
+
+            el(
+
+                "span",
+
+                day === today()
+
+                    ? "مهام اليوم"
+
+                    : "يوم الدراسة القادم",
+
+                "today-tag"
+
+            )
+
+        );
+
+    }
+
+    const head = el(
+
+        "div",
+
+        null,
+
+        "day-meta"
+
+    );
+
+    head.append(
+
+        el("h3", fmt(day)),
+
+        el(
+
+            "span",
+
+            list.length +
+
+                " حصة" +
+
+                (completed ? " منجزة" : ""),
+
+            "pill"
+
+        )
+
+    );
+
+    card.append(head);
+
+    list.forEach(task => {
+
+        card.append(
+
+            checkbox(task, "schedule")
+
+        );
+
+    });
+
+    return card;
+
+}
+
+/* ==========================================
+   عرض جدول الدراسة
+========================================== */
+
+function renderSchedule(plan) {
+
+    const root = $("schedule");
+
+    const history = $("history");
+
+    root.replaceChildren();
+
+    if (!plan.rows.length) {
+
+        root.append(
+
+            el(
+
+                "div",
+
+                "برافو! ختمت جميع حصص المادة. حان وقت المراجعة 💪",
+
+                "success-message"
+
+            )
+
+        );
+
+    }
+
+    let week = null;
+
+    let weekKey = null;
+
+    plan.rows.forEach((row, index) => {
+
+        const offset = (
+
+            date(row.day).getDay() + 1
+
+        ) % 7;
+
+        const saturday = add(
+
+            row.day,
+
+            -offset
+
+        );
+
+        if (saturday !== weekKey) {
+
+            weekKey = saturday;
+
+            week = el(
+
+                "section",
+
+                null,
+
+                "week"
+
+            );
+
+            week.append(
+
+                el(
+
+                    "h2",
+
+                    "أسبوع " +
+
+                    fmt(saturday) +
+
+                    " – " +
+
+                    fmt(add(saturday, 6))
+
+                )
+
+            );
+
+            root.append(week);
+
+        }
+
+        week.append(
+
+            dayCard(
+
+                row.day,
+
+                row.list,
+
+                index === 0
+
+            )
+
+        );
+
+    });
+
+    /* سجل الحصص المنجزة */
+
+    const wasOpen =
+
+        history.querySelector("details")?.open || false;
+
+    history.replaceChildren();
+
+    if (plan.logged.length) {
+
+        const details = el(
+
+            "details",
+
+            null,
+
+            "history"
+
+        );
+
+        details.open = wasOpen ||
+
+            plan.logged.some(
+
+                task => state.done[task.id] === today()
+
+            );
+
+        details.append(
+
+            el(
+
+                "summary",
+
+                "الحصص المنجزة من جدولك (" +
+
+                plan.logged.length +
+
+                ")"
+
+            )
+
+        );
+
+        const dates = [
+
+            ...new Set(
+
+                plan.logged.map(
+
+                    task => state.done[task.id]
+
+                )
+
+            )
+
+        ].sort().reverse();
+
+        for (const day of dates) {
+
+            details.append(
+
+                dayCard(
+
+                    day,
+
+                    plan.logged.filter(
+
+                        task => state.done[task.id] === day
+
+                    ),
+
+                    false,
+
+                    true
+
+                )
+
+            );
+
+        }
+
+        history.append(details);
+
+    }
+
+}
+
+/* ==========================================
+   عرض جدول المراجعة
+========================================== */
+
+function renderReview(plan) {
+
+    const root = $("review");
+
+    root.replaceChildren();
+
+    $("reviewProgress").textContent =
+
+        "أنجزت " +
+
+        Object.keys(state.reviews).length +
+
+        " من 7 أيام مراجعة.";
+
+    reviewNames.forEach((title, index) => {
+
+        const card = el(
+
+            "article",
+
+            null,
+
+            "day"
+
+        );
+
+        const head = el(
+
+            "div",
+
+            null,
+
+            "day-meta"
+
+        );
+
+        head.append(
+
+            el(
+
+                "h3",
+
+                fmt(add(plan.reviewStart, index))
+
+            ),
+
+            el(
+
+                "span",
+
+                "اليوم " + (index + 1),
+
+                "pill"
+
+            )
+
+        );
+
+        card.append(head);
+
+        const label = el("label");
+
+        const box = el("input");
+
+        box.type = "checkbox";
+
+        box.checked = !!state.reviews[index];
+
+        box.addEventListener("change", () => {
+
+            if (box.checked) {
+
+                state.reviews[index] = true;
+
+            } else {
+
+                delete state.reviews[index];
+
+            }
+
+            save();
+
+            render();
+
+        });
+
+        label.append(
+
+            box,
+
+            el("span", title)
+
+        );
+
+        card.append(label);
+
+        root.append(card);
+
+    });
+
+}
+
+/* ==========================================
+   تحديث الصفحة ونسبة الإنجاز
+========================================== */
+
+function render() {
+
+    renderPrefs();
+
+    renderCatalog();
+
+    const plan = calculate();
+
+    const completed = tasks.filter(done).length;
+
+    const remaining = tasks.length - completed;
+
+    const percent = Math.round(
+
+        100 * completed / tasks.length
+
+    );
+
+    $("heroTotal").textContent = tasks.length;
+
+    $("percent").textContent = percent + "%";
+
+    $("bar").max = tasks.length;
+
+    $("bar").value = completed;
+
+    $("count").textContent =
+
+        completed + " / " + tasks.length;
+
+    $("left").textContent = remaining;
+
+    $("finish").textContent = remaining
+
+        ? fmt(plan.finish)
+
+        : plan.finish
+
+            ? fmt(plan.finish)
+
+            : "تم الختم";
+
+    $("end").textContent = fmt(plan.reviewEnd);
+
+    $("notice").textContent = storageOK
+
+        ? "✓ تقدمك محفوظ تلقائيًا على هذا المتصفح."
+
+        : "تعذر حفظ التقدم في المتصفح. قد تفقده عند إغلاق الصفحة.";
+
+    /* تنبيه الطالب إذا تجاوز التاريخ المستهدف */
+
+    const late = plan.reviewEnd > DEADLINE;
+
+    $("warning").textContent = late
+
+        ? "حسب جدولك، نهاية المراجعة بعد 19/1/2027. إذا هدفك تخلص قبل 20/1، زِد عدد الحصص أو أيام الدراسة إذا كان وقتك يسمح."
+
+        : "ممتاز! جدولك الحالي بيسمح بالختم وإنهاء المراجعة قبل 20/1/2027.";
+
+    $("warning").className = late
+
+        ? "warning"
+
+        : "notice-success";
+
+    $("scheduleRules").textContent =
+
+        "الحد الأقصى " +
+
+        state.limit +
+
+        " حصة في يوم الدراسة، " +
+
+        state.days.length +
+
+        " أيام أسبوعيًا. حط صح عند إنجاز الحصة؛ الحصص المتبقية ومواعيد الختم تتحدث تلقائيًا.";
+
+    renderSchedule(plan);
+
+    renderReview(plan);
+
+}
+
+/* ==========================================
+   تغيير تاريخ بداية الدراسة
+========================================== */
+
+$("start").min = "2026-01-01";
+
+$("start").max = "2030-12-31";
+
+$("start").addEventListener("change", event => {
+
+    if (valid(event.target.value)) {
+
+        state.start = event.target.value;
+
+        state.reviewAnchor = null;
+
+        save();
+
+        render();
+
+    } else {
+
+        event.target.value = state.start;
+
+    }
+
+});
+
+/* ==========================================
+   تغيير عدد الحصص اليومية
+========================================== */
+
+$("dailyLimit").addEventListener("change", event => {
+
+    state.limit = Number(event.target.value);
+
+    save();
+
+    render();
+
+});
+
+/* ==========================================
+   عرض الخطة الشخصية
+========================================== */
+
+$("apply").addEventListener("click", () => {
+
+    $("dashboard").scrollIntoView({
+
+        behavior: "smooth"
+
+    });
+
+});
+
+/* ==========================================
+   إعادة ضبط الخطة
+========================================== */
+
+$("reset").addEventListener("click", () => {
+
+    const confirmed = confirm(
+
+        "هل أنت متأكد؟ سيتم حذف جميع الحصص المنجزة وإعدادات خطتك ومراجعتك."
+
+    );
+
+    if (confirmed) {
+
+        state = defaults();
+
+        save();
+
+        render();
+
+        $("setup").scrollIntoView();
+
+    }
+
+});
+
+/* ==========================================
+   تشغيل الصفحة
+========================================== */
+
+render();
+
+</script>
+
+</body>
+</html>

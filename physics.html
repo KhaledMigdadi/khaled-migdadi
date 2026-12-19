@@ -1,11 +1,14 @@
+
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8" />
+
+  <meta charset="utf-8">
+
   <meta
     name="viewport"
     content="width=device-width, initial-scale=1.0, viewport-fit=cover"
-  />
+  >
 
   <title>الفيزياء | الأستاذ خالد مقدادي</title>
 
@@ -15,6 +18,7 @@
   >
 
   <style>
+
     :root {
       --gold: #f5c542;
       --neon-gold: #ffdf00;
@@ -57,13 +61,17 @@
       max-width: 100%;
     }
 
-    /* خلفية الصفحة */
+    /* =====================================
+       خلفية الصفحة
+    ===================================== */
+
     .cyber-grid {
       position: fixed;
       top: 50%;
       left: 50%;
       width: 200vw;
       height: 200vh;
+
       transform:
         translate(-50%, -50%)
         perspective(600px)
@@ -85,6 +93,7 @@
         clamp(30px, 8vw, 50px);
 
       animation: gridMove 5s linear infinite;
+
       z-index: -2;
 
       mask-image:
@@ -95,6 +104,7 @@
     }
 
     @keyframes gridMove {
+
       0% {
         transform:
           translate(-50%, -50%)
@@ -110,6 +120,7 @@
           rotateX(60deg)
           translateY(50px);
       }
+
     }
 
     .ambient-light {
@@ -118,6 +129,7 @@
       left: 50%;
       width: 80vw;
       height: 50vh;
+
       transform: translateX(-50%);
 
       background:
@@ -131,7 +143,10 @@
       pointer-events: none;
     }
 
-    /* الهيدر */
+    /* =====================================
+       HEADER
+    ===================================== */
+
     header {
       position: sticky;
       top: 0;
@@ -146,11 +161,15 @@
       gap: 10px;
 
       background: rgba(5, 2, 10, 0.8);
+
       backdrop-filter: blur(10px);
       -webkit-backdrop-filter: blur(10px);
 
-      border-bottom: 1px solid rgba(245, 197, 66, 0.3);
-      box-shadow: 0 5px 20px rgba(157, 78, 221, 0.2);
+      border-bottom:
+        1px solid rgba(245, 197, 66, 0.3);
+
+      box-shadow:
+        0 5px 20px rgba(157, 78, 221, 0.2);
     }
 
     .brand {
@@ -163,6 +182,7 @@
 
     .back-btn {
       padding: 8px 16px;
+
       border: 1px solid var(--gold);
       border-radius: 4px;
 
@@ -187,9 +207,13 @@
       box-shadow: 0 0 20px var(--gold);
     }
 
-    /* عنوان الصفحة */
+    /* =====================================
+       عنوان الصفحة
+    ===================================== */
+
     .page-header {
       position: relative;
+
       padding:
         clamp(32px, 8vw, 50px)
         var(--pad-x)
@@ -221,7 +245,10 @@
       line-height: 1.6;
     }
 
-    /* شبكة البطاقات */
+    /* =====================================
+       شبكة البطاقات
+    ===================================== */
+
     .grid-container {
       width: 100%;
       max-width: 1200px;
@@ -241,6 +268,7 @@
         );
 
       gap: clamp(16px, 4vw, 30px);
+
       flex: 1;
     }
 
@@ -321,17 +349,21 @@
 
     .card .icon {
       margin-bottom: 15px;
+
       display: inline-block;
 
       font-size: clamp(40px, 11vw, 50px);
 
       filter: drop-shadow(0 0 10px var(--gold));
+
       transition: 0.4s;
     }
 
     .card:hover .icon {
       transform: scale(1.2) rotateY(180deg);
-      filter: drop-shadow(0 0 20px var(--neon-gold));
+
+      filter:
+        drop-shadow(0 0 20px var(--neon-gold));
     }
 
     .card h3 {
@@ -385,11 +417,25 @@
       filter: grayscale(1);
     }
 
-    /* أيقونات قنوات التواصل */
-    .card.telegram { --social-color: #29b6f6; }
-    .card.instagram { --social-color: #f5609b; }
-    .card.facebook { --social-color: #478bff; }
-    .card.whatsapp { --social-color: #25d366; }
+    /* =====================================
+       أيقونات التواصل الاجتماعي
+    ===================================== */
+
+    .card.telegram {
+      --social-color: #29b6f6;
+    }
+
+    .card.instagram {
+      --social-color: #f5609b;
+    }
+
+    .card.facebook {
+      --social-color: #478bff;
+    }
+
+    .card.whatsapp {
+      --social-color: #25d366;
+    }
 
     .card.telegram,
     .card.instagram,
@@ -405,9 +451,12 @@
 
     .card .icon svg {
       display: block;
+
       width: clamp(39px, 7vw, 50px);
       height: clamp(39px, 7vw, 50px);
+
       margin-inline: auto;
+
       color: var(--social-color);
     }
 
@@ -415,7 +464,8 @@
     .card.instagram .icon,
     .card.facebook .icon,
     .card.whatsapp .icon {
-      filter: drop-shadow(0 0 8px var(--social-color));
+      filter:
+        drop-shadow(0 0 8px var(--social-color));
     }
 
     .card.telegram:hover .icon,
@@ -425,7 +475,10 @@
       transform: scale(1.12);
     }
 
-    /* معرض الصور */
+    /* =====================================
+       معرض الصور
+    ===================================== */
+
     .gallery-section {
       width: 100%;
       max-width: 1200px;
@@ -445,6 +498,7 @@
 
     .gallery-heading h2 {
       color: var(--gold);
+
       font-size: clamp(23px, 4vw, 34px);
       line-height: 1.35;
 
@@ -454,6 +508,7 @@
 
     .gallery-heading p {
       margin-top: 5px;
+
       color: #cdb8e8;
       font-size: 14px;
     }
@@ -594,6 +649,7 @@
         0 12px 28px rgba(0, 0, 0, 0.38);
 
       opacity: 0.64;
+
       transform: scale(0.94);
 
       transition:
@@ -690,6 +746,7 @@
       border-radius: 999px;
 
       background: rgba(255, 255, 255, 0.24);
+
       cursor: pointer;
       transition: 0.25s ease;
     }
@@ -708,7 +765,10 @@
         0 0 12px rgba(245, 197, 66, 0.34);
     }
 
-    /* نافذة الفيديو */
+    /* =====================================
+       نافذة الفيديو
+    ===================================== */
+
     .modal {
       position: fixed;
       inset: 0;
@@ -716,6 +776,7 @@
 
       width: 100%;
       height: 100%;
+
       padding: 20px;
 
       display: none;
@@ -762,6 +823,7 @@
     .modal-content iframe {
       width: 100%;
       height: auto;
+
       aspect-ratio: 16 / 9;
 
       display: block;
@@ -774,6 +836,7 @@
       left: 0;
 
       color: var(--neon-gold);
+
       background: none;
       border: none;
 
@@ -792,9 +855,15 @@
       transform: scale(1.1);
     }
 
+    /* =====================================
+       FOOTER
+    ===================================== */
+
     footer {
       margin-top: auto;
+
       padding: 20px var(--pad-x);
+
       padding-bottom:
         max(20px, env(safe-area-inset-bottom));
 
@@ -806,8 +875,12 @@
       text-align: center;
     }
 
-    /* تنسيق الهاتف */
+    /* =====================================
+       تنسيق الهاتف
+    ===================================== */
+
     @media (max-width: 700px) {
+
       :root {
         --pad-x: 14px;
       }
@@ -853,6 +926,7 @@
         max-width: 540px;
 
         grid-template-columns: minmax(0, 1fr);
+
         gap: 14px;
 
         padding: 10px 14px 37px;
@@ -943,8 +1017,10 @@
 
       .gallery-track {
         grid-auto-columns: 84%;
+
         gap: 12px;
         scroll-padding-inline: 8%;
+
         padding: 6px 5px 10px;
       }
 
@@ -955,9 +1031,11 @@
       footer {
         padding-inline: 14px;
       }
+
     }
 
     @media (max-width: 350px) {
+
       .brand {
         font-size: 15px;
       }
@@ -970,20 +1048,28 @@
       .card {
         clip-path: none;
       }
+
     }
 
     /* تأثير اللمس على الهاتف */
+
     @media (hover: none) {
+
       .card:hover {
         transform: none;
+
         border-color: rgba(157, 78, 221, 0.4);
+
         background: var(--card-bg);
+
         box-shadow: none;
       }
 
       .card:active {
         transform: scale(0.985);
+
         border-color: var(--neon-gold);
+
         background: rgba(20, 5, 35, 0.95);
 
         box-shadow:
@@ -992,14 +1078,18 @@
 
       .card.locked:active {
         transform: none;
+
         border-color: #555;
+
         background: var(--card-bg);
+
         box-shadow: none;
       }
+
     }
 
-    /* الهاتف بالوضع الأفقي */
     @media (max-height: 500px) {
+
       .close-modal {
         top: 6px;
         left: 6px;
@@ -1010,11 +1100,14 @@
         border-radius: 50%;
 
         background: rgba(0, 0, 0, 0.6);
+
         font-size: 22px;
       }
+
     }
 
     @media (prefers-reduced-motion: reduce) {
+
       .cyber-grid {
         animation: none;
       }
@@ -1030,30 +1123,260 @@
       .gallery-track {
         scroll-behavior: auto;
       }
+
     }
+
+    /* =====================================
+       زر خطة إنقاذ الفصل الأول - NEW
+    ===================================== */
+
+    .card.rescue-plan {
+      grid-column: 1 / -1;
+
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      justify-content: flex-start;
+
+      gap: 22px;
+
+      min-height: 142px;
+
+      padding: 25px 28px;
+
+      text-align: right;
+
+      color: #26160a;
+
+      background:
+        linear-gradient(
+          115deg,
+          #fff1a1 0%,
+          #f8cf53 48%,
+          #e8a833 100%
+        );
+
+      border: 1px solid #ffe398;
+      border-bottom: 4px solid #c18724;
+
+      box-shadow:
+        0 8px 32px rgba(245, 197, 66, 0.26);
+    }
+
+    .card.rescue-plan .icon {
+      flex: 0 0 70px;
+
+      width: 70px;
+      height: 70px;
+
+      display: grid;
+      place-items: center;
+
+      margin: 0;
+
+      border-radius: 16px;
+
+      background:
+        rgba(255, 255, 255, 0.3);
+
+      box-shadow:
+        inset 0 0 0 1px rgba(255, 255, 255, 0.42);
+
+      color: #321b44;
+      font-size: 38px;
+
+      filter: none;
+    }
+
+    .rescue-copy {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .card.rescue-plan h3 {
+      color: #291638;
+
+      margin: 0 0 6px;
+
+      font-size: clamp(21px, 3vw, 30px);
+
+      font-weight: 900;
+    }
+
+    .card.rescue-plan p {
+      color: #44301b;
+
+      font-size: 15px;
+      line-height: 1.7;
+      font-weight: 700;
+    }
+
+    .rescue-cta {
+      flex-shrink: 0;
+
+      background: #251333;
+      color: #ffe8a2;
+
+      padding: 12px 22px;
+
+      border-radius: 10px;
+
+      font-weight: 900;
+      font-size: 14px;
+      text-align: center;
+
+      box-shadow:
+        0 4px 15px #3b204755;
+    }
+
+    .card.rescue-plan:hover,
+    .card.rescue-plan:active {
+      background:
+        linear-gradient(
+          115deg,
+          #fff1a1,
+          #f8cf53,
+          #e8a833
+        );
+
+      border-color: #ffe398;
+
+      box-shadow:
+        0 12px 38px rgba(245, 197, 66, 0.36);
+    }
+
+    .card.rescue-plan:hover .icon {
+      transform: none;
+      filter: none;
+    }
+
+    .card.rescue-plan:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 4px;
+      clip-path: none;
+    }
+
+    /* تنسيق زر الخطة على الهاتف */
+
+    @media (max-width: 700px) {
+
+      .card.rescue-plan {
+        flex-wrap: wrap;
+
+        min-height: 0;
+
+        gap: 12px;
+
+        padding: 18px 15px;
+      }
+
+      .card.rescue-plan .icon {
+        flex-basis: 50px;
+
+        width: 50px;
+        height: 50px;
+
+        border-radius: 12px;
+
+        font-size: 28px;
+      }
+
+      .card.rescue-plan h3 {
+        font-size: 19px;
+      }
+
+      .card.rescue-plan p {
+        font-size: 13px;
+      }
+
+      .rescue-cta {
+        flex: 1 0 100%;
+
+        padding: 10px 15px;
+      }
+
+    }
+
   </style>
+
 </head>
 
 <body>
 
   <div class="cyber-grid"></div>
+
   <div class="ambient-light"></div>
 
+  <!-- =====================================
+       HEADER
+  ===================================== -->
+
   <header>
-    <div class="brand">الفيزياء ⚡</div>
-    <a href="index.html" class="back-btn">رجوع ↩</a>
+
+    <div class="brand">
+      الفيزياء ⚡
+    </div>
+
+    <a href="index.html" class="back-btn">
+      رجوع ↩
+    </a>
+
   </header>
 
+  <!-- =====================================
+       PAGE HEADER
+  ===================================== -->
+
   <div class="page-header">
-    <h1>مادة <span>الفيزياء</span></h1>
+
+    <h1>
+      مادة <span>الفيزياء</span>
+    </h1>
 
     <p>
       أهلًا وسهلًا فيك يارب أشوفك أجدع مهندس
       طريقنا للفل مارك بلّش.
     </p>
+
   </div>
 
+  <!-- =====================================
+       MAIN CARDS
+  ===================================== -->
+
   <div class="grid-container">
+
+    <!-- خطة إنقاذ الفصل الأول -->
+
+    <a
+      href="plan%20phy.html"
+      class="card rescue-plan"
+    >
+
+      <div class="icon" aria-hidden="true">
+        ⚡
+      </div>
+
+      <div class="rescue-copy">
+
+        <h3>
+          خطة إنقاذ الفصل الأول
+        </h3>
+
+        <p>
+          حدد الحصص اللي أنجزتها ووقتك المتاح،
+          واحصل على جدول شخصي لختم الفيزياء و7 أيام مراجعة.
+        </p>
+
+      </div>
+
+      <span class="rescue-cta">
+        ابدأ خطتك الآن ←
+      </span>
+
+    </a>
+
+    <!-- شراء البطاقة -->
 
     <a
       href="https://wa.me/962792004566"
@@ -1061,14 +1384,21 @@
       rel="noopener"
       class="card buy"
     >
-      <div class="icon">💳</div>
+
+      <div class="icon">
+        💳
+      </div>
+
       <h3>شراء البطاقة</h3>
 
       <p>
         اطلب بطاقتك الآن لتفعيل دورتك الشاملة
         واستلام الكود الخاص بك.
       </p>
+
     </a>
+
+    <!-- خطة المادة والمواعيد -->
 
     <div
       class="card"
@@ -1082,14 +1412,21 @@
         }
       "
     >
-      <div class="icon">🎯</div>
+
+      <div class="icon">
+        🎯
+      </div>
+
       <h3>خطة المادة والمواعيد</h3>
 
       <p>
         شاهد الاستراتيجية التي سنتبعها
         ومواعيد نزول الحصص الأسبوعية.
       </p>
+
     </div>
+
+    <!-- حصص التأسيس -->
 
     <a
       href="https://www.youtube.com/watch?v=gX_L4WW9euc&list=PL6ogumG5qc9vcTdaWPieMqk7_gGj6nSzQ&pp=sAgC"
@@ -1097,14 +1434,21 @@
       rel="noopener"
       class="card"
     >
-      <div class="icon">🧱</div>
+
+      <div class="icon">
+        🧱
+      </div>
+
       <h3>حصص التأسيس</h3>
 
       <p>
         حجر الأساس. ابدأ من هنا لتبني قاعدة قوية
         في مفاهيم الفيزياء قبل المنهج.
       </p>
+
     </a>
+
+    <!-- حصص مجانية -->
 
     <a
       href="https://www.youtube.com/watch?v=PTQ90ilAbTw&list=PLcME8YDKW44Y&pp=sAgC"
@@ -1112,14 +1456,21 @@
       rel="noopener"
       class="card"
     >
-      <div class="icon">🔓</div>
+
+      <div class="icon">
+        🔓
+      </div>
+
       <h3>حصص مجانية</h3>
 
       <p>
         شاهد أسلوب الشرح واستفد من الحصص
         المفتوحة المتاحة للجميع.
       </p>
+
     </a>
+
+    <!-- جروب الواتساب -->
 
     <a
       href="https://chat.whatsapp.com/DP8LsCG4S3IF7XsnyKPsLn"
@@ -1127,69 +1478,194 @@
       rel="noopener"
       class="card whatsapp"
     >
-      <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="currentColor" d="M20.52 3.48A11.87 11.87 0 0 0 12.04 0C5.46 0 .1 5.35.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.26-1.64a11.93 11.93 0 0 0 5.78 1.47h.01C18.63 23.83 24 18.48 24 11.9c0-3.19-1.24-6.18-3.48-8.42ZM12.05 21.8a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.71.97.99-3.62-.23-.37a9.89 9.89 0 0 1-1.51-5.25c0-5.47 4.45-9.92 9.85-9.92 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.9 6.99c0 5.46-4.45 9.89-9.88 9.89Z"/><path fill="currentColor" d="M17.48 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.49-.89-.79-1.49-1.77-1.66-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/></svg></div>
+
+      <div class="icon" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" focusable="false">
+
+          <path
+            fill="currentColor"
+            d="M20.52 3.48A11.87 11.87 0 0 0 12.04 0C5.46 0 .1 5.35.1 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.26-1.64a11.93 11.93 0 0 0 5.78 1.47h.01C18.63 23.83 24 18.48 24 11.9c0-3.19-1.24-6.18-3.48-8.42ZM12.05 21.8a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.71.97.99-3.62-.23-.37a9.89 9.89 0 0 1-1.51-5.25c0-5.47 4.45-9.92 9.85-9.92 2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.9 6.99c0 5.46-4.45 9.89-9.88 9.89Z"
+          />
+
+          <path
+            fill="currentColor"
+            d="M17.48 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.49-.89-.79-1.49-1.77-1.66-2.07-.18-.3-.02-.46.13-.61.13-.13.3-.35.44-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"
+          />
+
+        </svg>
+
+      </div>
+
       <h3>جروب الواتساب</h3>
 
       <p>
         انضم لزملائك لمناقشة الأسئلة
         ومتابعة كل جديد يخص المادة.
       </p>
+
     </a>
 
-      <a
-        href="https://t.me/khaled_migdadi0"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="card telegram"
-      >
-        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="12" fill="currentColor"/><path fill="#fff" d="m5.1 11.6 13.1-5.1c.6-.2 1.1.1.9.9l-2.2 10.4c-.2.7-.6.9-1.2.5l-3.3-2.4-1.6 1.5c-.2.2-.3.3-.6.3l.2-3.4 6.2-5.6c.3-.2-.1-.4-.4-.2l-7.7 4.8-3.3-1c-.7-.2-.7-.5-.1-.7Z"/></svg></div>
-        <h3>قناة التيلجرام</h3>
-        <p>تابع قناة الأستاذ لتصلك الملفات وآخر التحديثات.</p>
-      </a>
+    <!-- قناة التيلجرام -->
 
-      <a
-        href="https://www.instagram.com/channel/29R0Wb4PEchHWUdQ/"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="card instagram"
-      >
-        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.25" fill="currentColor"/></svg></div>
-        <h3>قناة الإنستغرام</h3>
-        <p>انضم للقناة وتابع أخبار الأستاذ والتنويهات الجديدة.</p>
-      </a>
+    <a
+      href="https://t.me/khaled_migdadi0"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="card telegram"
+    >
 
-      <a
-        href="https://www.facebook.com/share/g/19fBwhHttu/"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="card facebook"
-      >
-        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path fill="currentColor" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047v-2.66c0-3.026 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.971h-1.513c-1.491 0-1.956.931-1.956 1.887v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z"/></svg></div>
-        <h3>جروب الفيسبوك</h3>
-        <p>انضم للجروب لمتابعة المنشورات والتفاعل مع مجتمع الطلاب.</p>
-      </a>
+      <div class="icon" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" focusable="false">
+
+          <circle
+            cx="12"
+            cy="12"
+            r="12"
+            fill="currentColor"
+          />
+
+          <path
+            fill="#fff"
+            d="m5.1 11.6 13.1-5.1c.6-.2 1.1.1.9.9l-2.2 10.4c-.2.7-.6.9-1.2.5l-3.3-2.4-1.6 1.5c-.2.2-.3.3-.5.3l.2-4.2 7.7-6.9c.3-.3-.1-.4-.4-.2l-9.5 6-4.1-1.3c-.9-.3-.7-.8.4-1.2Z"
+          />
+
+        </svg>
+
+      </div>
+
+      <h3>قناة التيلجرام</h3>
+
+      <p>
+        تابع قناة الأستاذ لتصلك الملفات وآخر التحديثات.
+      </p>
+
+    </a>
+
+    <!-- قناة الإنستغرام -->
+
+    <a
+      href="https://www.instagram.com/channel/29R0Wb4PEchHWUdQ/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="card instagram"
+    >
+
+      <div class="icon" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" focusable="false">
+
+          <rect
+            x="3"
+            y="3"
+            width="18"
+            height="18"
+            rx="5"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+
+          <circle
+            cx="12"
+            cy="12"
+            r="4.2"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          />
+
+          <circle
+            cx="17.5"
+            cy="6.5"
+            r="1.25"
+            fill="currentColor"
+          />
+
+        </svg>
+
+      </div>
+
+      <h3>قناة الإنستغرام</h3>
+
+      <p>
+        انضم للقناة وتابع أخبار الأستاذ والتنويهات الجديدة.
+      </p>
+
+    </a>
+
+    <!-- جروب الفيسبوك -->
+
+    <a
+      href="https://www.facebook.com/share/g/19fBwhHttu/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="card facebook"
+    >
+
+      <div class="icon" aria-hidden="true">
+
+        <svg viewBox="0 0 24 24" focusable="false">
+
+          <path
+            fill="currentColor"
+            d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047v-2.66c0-3.026 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.971h-1.513c-1.491 0-1.956.931-1.956 1.887v2.264h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073Z"
+          />
+
+        </svg>
+
+      </div>
+
+      <h3>جروب الفيسبوك</h3>
+
+      <p>
+        انضم للجروب لمتابعة المنشورات والتفاعل مع مجتمع الطلاب.
+      </p>
+
+    </a>
+
+    <!-- بنك الملفات -->
 
     <a href="physics bag.html" class="card">
-      <div class="icon">📂</div>
+
+      <div class="icon">
+        📂
+      </div>
+
       <h3>بنك الملفات</h3>
-      <p>الملفات الورقية وأوراق العمل</p>
+
+      <p>
+        الملفات الورقية وأوراق العمل
+      </p>
+
     </a>
 
+    <!-- اختبارات الفيزياء -->
+
     <a href="physics%20exams.html" class="card">
-  <div class="icon">📝</div>
 
-  <h3>اختبارات الفيزياء</h3>
+      <div class="icon">
+        📝
+      </div>
 
-  <p>
-    امتحان لكل وحدة مع نسخة إلكترونية،
-    PDF والإجابات النموذجية.
-  </p>
-</a>
+      <h3>اختبارات الفيزياء</h3>
+
+      <p>
+        امتحان لكل وحدة مع نسخة إلكترونية،
+        PDF والإجابات النموذجية.
+      </p>
+
+    </a>
 
   </div>
 
-  <!-- نافذة الفيديو -->
+  <!-- =====================================
+       نافذة فيديو خطة المادة
+  ===================================== -->
+
   <div class="modal" id="videoModal">
+
     <div class="modal-content">
 
       <button
@@ -1211,27 +1687,36 @@
       ></iframe>
 
     </div>
+
   </div>
 
-  <!-- معرض الصور -->
+  <!-- =====================================
+       معرض صور حصص الفيزياء
+  ===================================== -->
+
   <section
     class="gallery-section"
     aria-labelledby="galleryTitle"
   >
 
     <div class="gallery-heading">
+
       <div>
+
         <h2 id="galleryTitle">
           من أجواء حصص الفيزياء ⚡
         </h2>
 
         <p>اسحب الصور لتشاهد المزيد</p>
+
       </div>
 
       <div
         class="gallery-controls"
+        role="group"
         aria-label="أزرار التنقل بين الصور"
       >
+
         <button
           type="button"
           class="gallery-btn"
@@ -1249,7 +1734,9 @@
         >
           →
         </button>
+
       </div>
+
     </div>
 
     <div class="gallery-frame">
@@ -1258,10 +1745,12 @@
         class="gallery-track"
         id="galleryTrack"
         tabindex="0"
+        role="region"
         aria-label="صور الأستاذ خالد مقدادي داخل الحصص"
       >
 
         <figure class="gallery-card active">
+
           <img
             src="image/dumpls.jpg"
             alt="الأستاذ خالد مقدادي أثناء شرح الفيزياء على اللوح"
@@ -1269,10 +1758,14 @@
             decoding="async"
           >
 
-          <span class="gallery-number">01</span>
+          <span class="gallery-number">
+            01
+          </span>
+
         </figure>
 
         <figure class="gallery-card">
+
           <img
             src="image/experment.jpg"
             alt="الأستاذ خالد مقدادي أثناء تجربة في حصة الفيزياء"
@@ -1280,10 +1773,14 @@
             decoding="async"
           >
 
-          <span class="gallery-number">02</span>
+          <span class="gallery-number">
+            02
+          </span>
+
         </figure>
 
         <figure class="gallery-card">
+
           <img
             src="image/heart.jpg"
             alt="الأستاذ خالد مقدادي في أجواء الحصة"
@@ -1291,10 +1788,14 @@
             decoding="async"
           >
 
-          <span class="gallery-number">03</span>
+          <span class="gallery-number">
+            03
+          </span>
+
         </figure>
 
         <figure class="gallery-card">
+
           <img
             src="image/spher.jpg"
             alt="الأستاذ خالد مقدادي يشرح باستخدام نموذج تعليمي"
@@ -1302,10 +1803,14 @@
             decoding="async"
           >
 
-          <span class="gallery-number">04</span>
+          <span class="gallery-number">
+            04
+          </span>
+
         </figure>
 
         <figure class="gallery-card">
+
           <img
             src="image/splash.jpg"
             alt="لقطة ممتعة من تجارب حصة الفيزياء"
@@ -1313,17 +1818,25 @@
             decoding="async"
           >
 
-          <span class="gallery-number">05</span>
+          <span class="gallery-number">
+            05
+          </span>
+
         </figure>
 
       </div>
+
     </div>
+
+    <!-- نقاط التنقل بين الصور -->
 
     <div
       class="gallery-dots"
       id="galleryDots"
+      role="group"
       aria-label="اختيار صورة"
     >
+
       <button
         type="button"
         class="gallery-dot active"
@@ -1353,20 +1866,36 @@
         class="gallery-dot"
         aria-label="الصورة الخامسة"
       ></button>
+
     </div>
 
   </section>
 
+  <!-- =====================================
+       FOOTER
+  ===================================== -->
+
   <footer>
+
     © <span id="year"></span>
+
     جميع الحقوق محفوظة — الأستاذ خالد مقدادي
+
   </footer>
 
+  <!-- =====================================
+       JAVASCRIPT
+  ===================================== -->
+
   <script>
+
     document.getElementById("year").textContent =
       new Date().getFullYear();
 
-    /* فيديو الخطة */
+    /* =====================================
+       فيديو الخطة
+    ===================================== */
+
     const modal =
       document.getElementById("videoModal");
 
@@ -1377,30 +1906,49 @@
       "https://www.youtube.com/embed/PTQ90ilAbTw?si=LJ7cNq8B4_v63MON";
 
     function openModal() {
+
       modal.classList.add("active");
+
       ytVideo.src = videoSrc;
+
       document.body.style.overflow = "hidden";
+
     }
 
     function closeModal() {
+
       modal.classList.remove("active");
+
       ytVideo.src = "";
+
       document.body.style.overflow = "";
+
     }
 
     window.addEventListener("click", function (event) {
+
       if (event.target === modal) {
+
         closeModal();
+
       }
+
     });
 
     window.addEventListener("keydown", function (event) {
+
       if (event.key === "Escape") {
+
         closeModal();
+
       }
+
     });
 
-    /* معرض الصور */
+    /* =====================================
+       معرض الصور
+    ===================================== */
+
     const galleryTrack =
       document.getElementById("galleryTrack");
 
@@ -1422,7 +1970,10 @@
 
     let galleryFrameRequest;
 
+    /* حساب مسافة التنقل */
+
     function getGalleryStep() {
+
       const styles =
         window.getComputedStyle(galleryTrack);
 
@@ -1433,29 +1984,51 @@
         galleryCards[0].getBoundingClientRect().width
         + gap
       );
+
     }
 
+    /* تحديد الصورة النشطة */
+
     function setActiveGalleryItem(index) {
+
       galleryCards.forEach(
+
         function (card, cardIndex) {
+
           card.classList.toggle(
+
             "active",
+
             cardIndex === index
+
           );
+
         }
+
       );
 
       galleryDots.forEach(
+
         function (dot, dotIndex) {
+
           dot.classList.toggle(
+
             "active",
+
             dotIndex === index
+
           );
+
         }
+
       );
+
     }
 
+    /* تحديث موقع الصور */
+
     function updateGalleryPosition() {
+
       const trackBox =
         galleryTrack.getBoundingClientRect();
 
@@ -1463,10 +2036,13 @@
         trackBox.left + trackBox.width / 2;
 
       let nearestIndex = 0;
+
       let nearestDistance = Infinity;
 
       galleryCards.forEach(
+
         function (card, index) {
+
           const cardBox =
             card.getBoundingClientRect();
 
@@ -1477,93 +2053,167 @@
             Math.abs(trackCenter - cardCenter);
 
           if (distance < nearestDistance) {
+
             nearestDistance = distance;
+
             nearestIndex = index;
+
           }
+
         }
+
       );
 
       setActiveGalleryItem(nearestIndex);
+
     }
 
+    /* السحب بين الصور */
+
     galleryTrack.addEventListener(
+
       "scroll",
+
       function () {
+
         window.cancelAnimationFrame(
+
           galleryFrameRequest
+
         );
 
         galleryFrameRequest =
+
           window.requestAnimationFrame(
+
             updateGalleryPosition
+
           );
+
       },
+
       { passive: true }
+
     );
+
+    /* زر الصورة السابقة */
 
     galleryPrev.addEventListener(
+
       "click",
+
       function () {
+
         galleryTrack.scrollBy({
+
           left: -getGalleryStep(),
+
           behavior: "smooth"
+
         });
+
       }
+
     );
+
+    /* زر الصورة التالية */
 
     galleryNext.addEventListener(
+
       "click",
+
       function () {
+
         galleryTrack.scrollBy({
+
           left: getGalleryStep(),
+
           behavior: "smooth"
+
         });
+
       }
+
     );
+
+    /* التنقل باستخدام النقاط */
 
     galleryDots.forEach(
+
       function (dot, index) {
+
         dot.addEventListener(
+
           "click",
+
           function () {
+
             galleryCards[index].scrollIntoView({
+
               behavior: "smooth",
+
               block: "nearest",
+
               inline: "center"
+
             });
+
           }
+
         );
+
       }
+
     );
 
+    /* التحكم باستخدام لوحة المفاتيح */
+
     galleryTrack.addEventListener(
+
       "keydown",
+
       function (event) {
+
         if (
+
           event.key === "ArrowLeft" ||
+
           event.key === "ArrowRight"
+
         ) {
+
           event.preventDefault();
 
           const direction =
             event.key === "ArrowRight" ? 1 : -1;
 
           galleryTrack.scrollBy({
+
             left:
               direction * getGalleryStep(),
+
             behavior: "smooth"
+
           });
+
         }
+
       }
+
     );
 
     window.addEventListener(
+
       "resize",
+
       updateGalleryPosition
+
     );
 
     updateGalleryPosition();
+
   </script>
 
 </body>
+
 </html>
