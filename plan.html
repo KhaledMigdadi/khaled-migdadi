@@ -1,0 +1,3136 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GEO CODE | خطتك الدراسية الذكية</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    color-scheme: dark;
+    --navy: #101d34;
+    --blue: #54b5ff;
+    --gold: #f7c85a;
+    --text: #f2f7ff;
+    --muted: #a7b5ca;
+    --border: #263952;
+    --white: #ffffff;
+    --ink: #132841;
+    --green: #1e8b66;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    color: var(--text);
+    font-family: 'Cairo', Tahoma, Arial, sans-serif;
+    line-height: 1.75;
+    background-color: #070a13;
+    background-image:
+        radial-gradient(ellipse at 4% 5%, #0b39534d 0%, transparent 48%),
+        radial-gradient(ellipse at 100% 48%, #203d634d 0%, transparent 48%),
+        radial-gradient(circle, #b0c5f336 0.65px, transparent 1.3px),
+        radial-gradient(circle, #89bbf020 0.9px, transparent 1.6px);
+    background-size:
+        100% 100%,
+        100% 100%,
+        83px 113px,
+        157px 137px;
+    background-position:
+        0 0,
+        0 0,
+        18px 20px,
+        49px 71px;
+}
+
+main {
+    max-width: 1110px;
+    margin: auto;
+    padding: 20px 26px 58px;
+}
+
+button, input, select, a, summary {
+    font: inherit;
+}
+
+button, a, summary, input[type="checkbox"], select {
+    cursor: pointer;
+}
+
+button {
+    border: 0;
+    font-weight: 800;
+    border-radius: 12px;
+    padding: 11px 17px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button, a, input, select, summary {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible {
+    outline: 3px solid #57bfff;
+    outline-offset: 3px;
+}
+
+.hide {
+    display: none !important;
+}
+
+/* HEADER */
+
+.top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0 20px;
+    border-bottom: 1px solid #31496777;
+}
+
+.brand {
+    color: #63baff;
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    text-shadow: 0 0 18px #4599df60;
+}
+
+.brand small {
+    display: block;
+    color: #b4c9df;
+    font-weight: 700;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    line-height: 1.3;
+    text-shadow: none;
+}
+
+.back {
+    padding: 8px 16px;
+    border: 1px solid #40546d;
+    background: #213047;
+    border-radius: 12px;
+    color: #eaf3ff;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.back:hover {
+    background: #2b4261;
+}
+
+/* HERO */
+
+.hero {
+    isolation: isolate;
+    position: relative;
+    text-align: center;
+    padding: 58px 20px 45px;
+    overflow: hidden;
+}
+
+.hero::before {
+    position: absolute;
+    z-index: -1;
+    content: "";
+    width: 530px;
+    height: 530px;
+    max-width: 110vw;
+    max-height: 110vw;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 1px solid #55b8ff19;
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 36px #55b8ff08,
+        0 0 0 72px #55b8ff06,
+        0 0 100px #2c81cd14 inset;
+    pointer-events: none;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #112c45;
+    border: 1px solid #355d81;
+    border-radius: 30px;
+    padding: 7px 16px;
+    color: #83cbff;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.hero h1 {
+    font-size: clamp(31px, 5vw, 53px);
+    line-height: 1.3;
+    margin: 15px 0;
+    font-weight: 900;
+    letter-spacing: -.9px;
+    text-wrap: balance;
+}
+
+.hero h1 span {
+    color: #60b8ff;
+    text-shadow: 0 0 30px #46a9fb30;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #b9c9db;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.hero-meta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    margin: 26px 0 0;
+    color: #becfe1;
+    font-size: 13px;
+}
+
+.hero-meta b {
+    font-weight: 900;
+    color: #70c7ff;
+    font-size: 17px;
+}
+
+.hero-meta span + span {
+    border-inline-start: 1px solid #344b62;
+    padding-inline-start: 20px;
+}
+
+/* PANELS */
+
+.panel {
+    background: linear-gradient(135deg, #101e35f7, #0d172cf7);
+    border: 1px solid #273c57;
+    border-radius: 22px;
+    padding: 28px;
+    margin: 0 0 24px;
+    box-shadow: 0 16px 48px #0003;
+    scroll-margin: 16px;
+}
+
+#setup {
+    border-bottom: 3px solid #2bbde4;
+}
+
+h2 {
+    font-size: 23px;
+    font-weight: 900;
+    line-height: 1.5;
+    margin: 0 0 14px;
+}
+
+h3 {
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.5;
+    margin: 0;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 14px;
+    margin: 8px 0 16px;
+}
+
+/* INSTRUCTIONS */
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin: 16px 0 30px;
+}
+
+.step {
+    background: #15263e;
+    border: 1px solid #2b3e56;
+    border-radius: 15px;
+    padding: 16px;
+    color: #b4c4d7;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.step b {
+    display: block;
+    font-size: 16px;
+    color: white;
+    margin: 2px 0 3px;
+    font-weight: 800;
+}
+
+.num {
+    display: inline-grid;
+    place-items: center;
+    width: 29px;
+    height: 29px;
+    border-radius: 9px;
+    background: #244467;
+    color: #8bd5ff;
+    font: bold 13px Arial;
+    margin-bottom: 6px;
+}
+
+/* STARTING OPTIONS */
+
+.choices {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.choice {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: right;
+    gap: 3px;
+    padding: 23px;
+    background: #132640;
+    border: 1px solid #354d68;
+    border-bottom: 3px solid #3b7bb1;
+    color: white;
+    border-radius: 17px;
+    font-size: 19px;
+    font-weight: 900;
+    transition: .18s;
+}
+
+.choice:hover {
+    background: #193452;
+    border-color: #6abde9;
+    transform: translateY(-2px);
+}
+
+.choice.primary {
+    background: linear-gradient(135deg, #143d66, #172a47);
+    border: 1px solid #57bafe;
+    border-bottom: 3px solid #41c6f8;
+    box-shadow: 0 0 22px #349ce51c;
+}
+
+.choice-icon {
+    display: grid;
+    place-items: center;
+    height: 48px;
+    width: 48px;
+    background: #ffffff12;
+    border-radius: 13px;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.choice small {
+    color: #b9cbdf;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.datebox {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin: 20px 0 8px;
+    padding: 16px;
+    background: #091629;
+    border: 1px solid #293e58;
+    border-radius: 13px;
+    font-weight: 700;
+}
+
+input[type="date"],
+.custom-field select {
+    color-scheme: dark;
+    color: #f0f7ff;
+    background: #0a172a;
+    border: 1px solid #3a5270;
+    border-radius: 10px;
+    padding: 10px 13px;
+    max-width: 100%;
+    font-weight: 700;
+}
+
+/* CUSTOM STUDY PLAN */
+
+.custom-plan {
+    margin: 18px 0;
+    padding: 20px;
+    background: #101c31;
+    border: 1px solid #355779;
+    border-radius: 17px;
+}
+
+.custom-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.custom-field {
+    display: block;
+    padding: 0;
+    font-size: 14px;
+    font-weight: 700;
+    color: #d5e5f7;
+}
+
+.custom-field select {
+    display: block;
+    width: 100%;
+    margin-top: 7px;
+}
+
+#dayChoices {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.day-choice {
+    background: #0b1729;
+    border: 1px solid #354c65;
+    color: #a5b8cd;
+    padding: 11px 4px;
+    min-width: 0;
+    font-size: 13px;
+}
+
+.day-choice[aria-pressed="true"] {
+    background: #183d62;
+    border: 1px solid #62c3f8;
+    color: #b1e5ff;
+    box-shadow: inset 0 -2px #48bdf5;
+}
+
+.custom-summary {
+    background: #103d3b66;
+    border: 1px solid #31766a66;
+    border-radius: 11px;
+    padding: 12px;
+    color: #8ceac7;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.jump {
+    display: inline-block;
+    background: linear-gradient(115deg, #4bc2f4, #508eea);
+    color: #06192f;
+    padding: 13px 19px;
+    margin-top: 12px;
+    font-weight: 900;
+    box-shadow: 0 4px 22px #3799ee2c;
+}
+
+.jump:hover {
+    filter: brightness(1.12);
+}
+
+/* قائمة الحصص المنجزة */
+
+#catalogWrap {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #35465a;
+}
+
+#catalog {
+    display: grid;
+    gap: 10px;
+}
+
+#catalog details {
+    color: var(--ink);
+    margin: 0;
+    background: white;
+    border: 1px solid #dbe5ef;
+    border-radius: 14px;
+    padding: 15px;
+    color-scheme: light;
+}
+
+#catalog details details {
+    background: #f1f6fb;
+    margin: 9px 0;
+    border: 1px solid #dae5ef;
+}
+
+#catalog details summary {
+    color: #17436b;
+    font-size: 15px;
+    font-weight: 900;
+    cursor: pointer;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0;
+}
+
+.secondary {
+    background: #1b3655;
+    color: #cde6ff;
+    border: 1px solid #365779;
+    font-size: 13px;
+}
+
+.secondary:hover {
+    filter: brightness(1.12);
+}
+
+#catalog .secondary {
+    background: #e6f2fd;
+    color: #154a78;
+    border-color: #c8def2;
+}
+
+/* PROGRESS DASHBOARD */
+
+.progresshead {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.progresshead strong {
+    font-weight: 900;
+    font-size: 38px;
+    color: #70d8ff;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
+}
+
+progress {
+    appearance: none;
+    width: 100%;
+    height: 13px;
+    border: 0;
+    border-radius: 50px;
+    overflow: hidden;
+    background: #263851;
+}
+
+progress::-webkit-progress-bar {
+    background: #263851;
+}
+
+progress::-webkit-progress-value {
+    background: linear-gradient(90deg, #3e8cf2, #36d5e9);
+    border-radius: 50px;
+}
+
+progress::-moz-progress-bar {
+    background: linear-gradient(90deg, #3e8cf2, #36d5e9);
+    border-radius: 50px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 19px 0;
+}
+
+.stat {
+    padding: 15px;
+    background: #152943;
+    border: 1px solid #2c4362;
+    color: #a9bfd8;
+    border-radius: 13px;
+    font-size: 13px;
+    font-weight: 700;
+    min-width: 0;
+}
+
+.stat b {
+    display: block;
+    color: white;
+    font-size: 20px;
+    margin-top: 5px;
+    line-height: 1.5;
+    font-weight: 900;
+    overflow-wrap: anywhere;
+}
+
+.stat:first-child b {
+    color: #7ad6ff;
+}
+
+.stat:nth-child(3) b,
+.stat:nth-child(4) b {
+    color: #f8ce76;
+}
+
+.save {
+    color: #8de0bd;
+    font-size: 12px;
+}
+
+.warning:not(:empty) {
+    background: #eeaa2920;
+    border: 1px solid #d59a4866;
+    color: #ffe0a2;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 14px;
+}
+
+.tabs {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-top: 16px;
+}
+
+.tabs a {
+    padding: 10px 15px;
+    border: 1px solid #3b5b7c;
+    background: #193451;
+    color: #d9edff;
+    font-weight: 800;
+    font-size: 13px;
+    border-radius: 10px;
+}
+
+.tabs a:hover {
+    background: #254b6d;
+}
+
+#dashboard {
+    border-top: 2px solid #46c6fa;
+}
+
+/* WHITE TO DO LIST */
+
+#schedulePanel,
+#reviewPanel {
+    background: linear-gradient(145deg, #0b1727, #0d1b2f);
+    border: 1px solid #2c415e;
+}
+
+.week {
+    margin: 25px 0 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.week > h2 {
+    grid-column: 1 / -1;
+    color: #cfe8ff;
+    font-size: 16px;
+    border-bottom: 1px solid #35516e;
+    padding: 0 0 10px;
+    margin: 0;
+}
+
+.day {
+    color-scheme: light;
+    color: var(--ink);
+    background: white;
+    border: 1px solid #d9e5ef;
+    border-radius: 15px;
+    padding: 17px;
+    min-width: 0;
+    box-shadow: 0 4px 15px #0002;
+}
+
+.day.next {
+    grid-column: 1 / -1;
+    background: white;
+    border: 2px solid #58b9f7;
+    box-shadow: 0 0 23px #3eb4ff25;
+}
+
+.day h3 {
+    color: #123c62;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.pill {
+    display: inline-block;
+    color: #456781;
+    font-size: 12px;
+    font-weight: 700;
+    background: #eaf2f9;
+    border-radius: 7px;
+    padding: 3px 8px;
+    margin-top: 7px;
+    margin-bottom: 6px;
+}
+
+.today-tag {
+    display: inline-block;
+    background: #e5f5ff;
+    color: #16689c;
+    border: 1px solid #bce5fc;
+    border-radius: 8px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 900;
+    margin: 0 0 9px;
+}
+
+.day label,
+#catalog label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 13px 3px;
+    color: var(--ink);
+    font-size: 15px;
+    font-weight: 700;
+    border-bottom: 1px solid #e6edf4;
+    cursor: pointer;
+    line-height: 1.6;
+}
+
+.day label:last-child,
+#catalog label:last-child {
+    border-bottom: 0;
+}
+
+.day label:hover,
+#catalog label:hover {
+    background: #f2f7fc;
+    border-radius: 7px;
+}
+
+.day label span,
+#catalog label span {
+    flex: 1;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+/* مربعات التشييك البيضاء */
+
+.day input[type="checkbox"],
+#catalog input[type="checkbox"] {
+    appearance: none;
+    display: grid;
+    place-content: center;
+    flex-shrink: 0;
+    width: 23px;
+    height: 23px;
+    margin: 1px 0 0;
+    background: white;
+    border: 2px solid #8ba8bf;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.day input[type="checkbox"]:checked,
+#catalog input[type="checkbox"]:checked {
+    background: white;
+    border-color: #1e9671;
+}
+
+.day input[type="checkbox"]:checked::after,
+#catalog input[type="checkbox"]:checked::after {
+    content: "✓";
+    color: #148660;
+    font: bold 21px / 1 Arial;
+}
+
+.day label:has(input:checked) span,
+#catalog label:has(input:checked) span {
+    color: #187f60;
+    text-decoration: line-through;
+}
+
+.extra {
+    display: block;
+    color: #895a13;
+    font-weight: 600;
+    font-size: 11px;
+    margin-top: 4px;
+}
+
+.day .muted {
+    color: #5a718a;
+}
+
+#schedule > .day {
+    margin-top: 15px;
+}
+
+#review {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 19px;
+}
+
+#review .day label {
+    border-bottom: 0;
+}
+
+.success-message {
+    color: #a2f0d0;
+    background: #10463577;
+    border: 1px solid #357c6177;
+    border-radius: 13px;
+    padding: 18px;
+    text-align: center;
+    font-weight: 800;
+}
+
+/* FOOTER */
+
+.footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 14px;
+    color: #9eb0c6;
+    font-size: 12px;
+    padding: 8px 4px 0;
+}
+
+.reset {
+    background: #191c2e;
+    color: #ffc3c6;
+    border: 1px solid #774b5c;
+    font-size: 12px;
+}
+
+/* MOBILE */
+
+@media (max-width: 720px) {
+
+    main {
+        padding: 13px 12px 35px;
+    }
+
+    .top {
+        padding: 7px 0 15px;
+    }
+
+    .brand {
+        font-size: 20px;
+    }
+
+    .back {
+        font-size: 12px;
+        padding: 8px 12px;
+    }
+
+    .hero {
+        padding: 37px 8px 31px;
+    }
+
+    .hero h1 {
+        font-size: clamp(28px, 7vw, 40px);
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    .hero-meta {
+        gap: 9px 12px;
+        font-size: 12px;
+        margin-top: 20px;
+    }
+
+    .hero-meta span + span {
+        padding-inline-start: 12px;
+    }
+
+    .hero-meta b {
+        font-size: 15px;
+    }
+
+    .panel {
+        padding: 16px;
+        border-radius: 18px;
+    }
+
+    .steps {
+        gap: 7px;
+        margin-bottom: 25px;
+    }
+
+    .step {
+        padding: 9px;
+        font-size: 11px;
+    }
+
+    .step b {
+        font-size: 13px;
+    }
+
+    .num {
+        width: 25px;
+        height: 25px;
+    }
+
+    .choices {
+        gap: 9px;
+    }
+
+    .choice {
+        padding: 13px;
+        font-size: 15px;
+        border-radius: 12px;
+    }
+
+    .choice small {
+        font-size: 11px;
+    }
+
+    .choice-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 20px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .stat {
+        padding: 12px;
+    }
+
+    .stat b {
+        font-size: 18px;
+    }
+
+    .custom-plan {
+        padding: 13px;
+    }
+
+    .custom-grid {
+        gap: 9px;
+    }
+
+    .custom-field {
+        font-size: 12px;
+    }
+
+    .custom-field select {
+        font-size: 13px;
+        padding: 9px 6px;
+    }
+
+    #dayChoices {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .week,
+    #review {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .day {
+        padding: 14px;
+    }
+
+    .day label,
+    #catalog label {
+        font-size: 14px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .muted {
+        font-size: 13px;
+    }
+
+    .day h3 {
+        font-size: 17px;
+    }
+
+    .progresshead strong {
+        font-size: 31px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+
+}
+
+/* ==========================================
+   تحسين وضوح قائمة الحصص المنجزة
+   التعديل النهائي
+========================================== */
+
+#catalog summary {
+    color: #174A7E;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+#catalog label {
+    color: #344B63;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.9;
+}
+
+#catalog label:has(input:checked) span {
+    color: #16805D;
+    font-weight: 500;
+}
+
+#catalogWrap h3 {
+    color: #FFFFFF;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+#catalogWrap > .muted {
+    color: #D0DDED;
+    font-size: 14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<main>
+
+<div class="top">
+
+    <div class="brand" dir="ltr">
+
+        GEO CODE
+
+        <small>EARTH SCIENCE</small>
+
+    </div>
+
+    <a class="back" href="./index.html">
+        العودة للحقيبة ↵
+    </a>
+
+</div>
+
+<header class="hero">
+
+    <div class="eyebrow">
+        الأستاذ خالد مقدادي | توجيهي 2009
+    </div>
+
+    <h1>
+        خطتك الذكية
+        <span>لختم علوم الأرض</span>
+    </h1>
+
+    <p>
+        مهما كان إنجازك بالمادة، هاي الخطة معمولة إلك!
+        حدد وين وصلت، وخلي الخطة ترتب لك باقي الطريق
+        نحو ختم الفصل الأول ومراجعته.
+    </p>
+
+    <div class="hero-meta">
+
+        <span><b>49</b> حصة</span>
+
+        <span><b>4</b> وحدات</span>
+
+        <span><b>6</b> أيام مراجعة</span>
+
+    </div>
+
+</header>
+
+<!-- واجهة البداية -->
+
+<section class="panel" id="setup">
+
+    <h2>كيف تستخدم الخطة؟</h2>
+
+    <div class="steps">
+
+        <div class="step">
+            <span class="num">1</span>
+            <b>حدد مستواك</b>
+            اختر وين وصلت بالمادة.
+        </div>
+
+        <div class="step">
+            <span class="num">2</span>
+            <b>اتبع جدولك</b>
+            حط صح بعد كل حصة بتنجزها.
+        </div>
+
+        <div class="step">
+            <span class="num">3</span>
+            <b>راجع المادة</b>
+            ستة أيام مراجعة شاملة.
+        </div>
+
+    </div>
+
+    <h2>وين وصلت بالمادة؟</h2>
+
+    <div class="choices">
+
+        <button class="choice" id="fresh">
+
+            <span class="choice-icon">🚀</span>
+
+            لسا ما بلشت
+
+            <small>اعرض خطتي من الصفر</small>
+
+        </button>
+
+        <button class="choice" id="partial">
+
+            <span class="choice-icon">📚</span>
+
+            دارس جزء من المادة
+
+            <small>خصص خطتك حسب إنجازك</small>
+
+        </button>
+
+    </div>
+
+    <!-- تاريخ البداية -->
+
+    <div class="datebox hide" id="dateWrap">
+
+        <span>📅 تاريخ بداية الدراسة:</span>
+
+        <input
+            type="date"
+            id="start"
+            aria-label="تاريخ بداية الدراسة"
+        >
+
+    </div>
+
+    <!-- تخصيص جدول الدراسة -->
+
+    <section class="custom-plan hide" id="customPlan">
+
+        <h3>خصص جدولك حسب وقتك</h3>
+
+        <p class="muted">
+            اختر عدد الحصص والأيام اللي بتناسبك.
+            الجدول والمواعيد بتتحدث مباشرة.
+        </p>
+
+        <div class="custom-grid">
+
+            <label class="custom-field" for="dailyLimit">
+
+                كم حصة بتقدر تدرس باليوم؟
+
+                <select id="dailyLimit">
+
+                    <option value="1">حصة واحدة</option>
+                    <option value="2">حصتين</option>
+                    <option value="3">3 حصص</option>
+                    <option value="4">4 حصص</option>
+
+                </select>
+
+            </label>
+
+            <label class="custom-field" for="weeklyDays">
+
+                كم يوم بتقدر تدرس بالأسبوع؟
+
+                <select id="weeklyDays">
+
+                    <option value="1">يوم واحد</option>
+                    <option value="2">يومين</option>
+                    <option value="3">3 أيام</option>
+                    <option value="4">4 أيام</option>
+                    <option value="5">5 أيام</option>
+                    <option value="6">6 أيام</option>
+                    <option value="7">7 أيام</option>
+
+                </select>
+
+            </label>
+
+        </div>
+
+        <p class="muted">
+            حدد الأيام المناسبة إلك.
+            الأيام المظللة بالأزرق هي أيام الدراسة.
+            بتقدر تغيرها حسب دوامك.
+        </p>
+
+        <!-- تم إصلاح مشكلة aria-label -->
+
+        <div
+            id="dayChoices"
+            role="group"
+            aria-label="أيام الدراسة"
+        ></div>
+
+        <p
+            id="customSummary"
+            class="custom-summary"
+            aria-live="polite"
+        ></p>
+
+        <button
+            type="button"
+            class="jump"
+            id="showCustomPlan"
+        >
+            عرض جدولي المحدث ←
+        </button>
+
+    </section>
+
+    <!-- تحديد الحصص المنجزة -->
+
+    <div id="catalogWrap" class="hide">
+
+        <h3>حدد الحصص اللي أنجزتها مسبقًا</h3>
+
+        <p class="muted">
+            افتح الوحدة ثم الدرس، وحط صح فقط على الحصص
+            اللي خلصتها. إذا مخلص وحدة كاملة مع أسئلتها،
+            اضغط تحديد الكل.
+            رح تتعدل خطتك تلقائيًا.
+        </p>
+
+        <div id="catalog"></div>
+
+        <button class="jump" id="apply">
+
+            عرض خطتي الشخصية ←
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- لوحة الإنجاز -->
+
+<section class="panel hide" id="dashboard">
+
+    <div class="progresshead">
+
+        <h2>إنجازك لحد الآن</h2>
+
+        <strong id="percent">0%</strong>
+
+    </div>
+
+    <progress
+        id="bar"
+        max="49"
+        value="0"
+        aria-label="نسبة إنجاز الحصص"
+    ></progress>
+
+    <div class="stats">
+
+        <div class="stat">
+            الحصص المنجزة
+            <b id="count">0 / 49</b>
+        </div>
+
+        <div class="stat">
+            الحصص المتبقية
+            <b id="left">49</b>
+        </div>
+
+        <div class="stat">
+            موعد ختم المادة
+            <b id="finish">—</b>
+        </div>
+
+        <div class="stat">
+            نهاية المراجعة
+            <b id="end">—</b>
+        </div>
+
+    </div>
+
+    <p class="muted" id="extraProgress"></p>
+
+    <div class="save" id="notice" role="status"></div>
+
+    <p class="warning" id="warning"></p>
+
+    <div class="tabs">
+
+        <a href="#schedulePanel">
+            جدول الدراسة
+        </a>
+
+        <a href="#reviewPanel">
+            جدول المراجعة
+        </a>
+
+        <button class="secondary hide" id="edit">
+            تعديل حصصي المنجزة
+        </button>
+
+    </div>
+
+</section>
+
+<!-- جدول الدراسة -->
+
+<section class="panel hide" id="schedulePanel">
+
+    <h2>📋 جدول الدراسة الشخصي</h2>
+
+    <p class="muted" id="scheduleRules"></p>
+
+    <p class="muted">
+        حط صح بعد كل حصة بتخلصها، ورح تتحدث خطتك
+        ومواعيد الختم تلقائيًا.
+    </p>
+
+    <div id="schedule"></div>
+
+</section>
+
+<!-- خطة المراجعة -->
+
+<section class="panel hide" id="reviewPanel">
+
+    <h2>🎯 خطة المراجعة الشاملة</h2>
+
+    <p class="muted">
+        ستة أيام للمراجعة، تبدأ بعد ختم جميع حصص المادة.
+        موعد المراجعة بيتغير حسب تقدمك.
+    </p>
+
+    <div id="review"></div>
+
+</section>
+
+<footer class="footer">
+
+    <span>
+
+        GEO CODE © الأستاذ خالد مقدادي
+
+        <br>
+
+        تقدمك محفوظ تلقائيًا على هذا المتصفح.
+
+    </span>
+
+    <button id="reset" class="reset hide">
+
+        إعادة ضبط الخطة
+
+    </button>
+
+</footer>
+
+</main>
+
+<script>
+
+/* ==========================================
+   بيانات الحصص
+========================================== */
+
+const unitNames = [
+
+    "الوقود الأحفوري",
+    "الاستكشاف الجيولوجي",
+    "التراكيب الجيولوجية",
+    "الصفائح التكتونية"
+
+];
+
+const videoNames = [
+
+    // الوحدة الأولى: 17 حصة
+
+    "غازات الدفيئة",
+    "ملخص غازات الدفيئة",
+    "التجربة الاستهلالية",
+    "الغازات الناتجة من احتراق الوقود الأحفوري",
+    "ملخص الغازات الناتجة من احتراق الوقود الأحفوري",
+    "حساب انبعاث غازات الدفيئة ومكافئ ثاني أكسيد الكربون",
+    "ملخص حساب الانبعاث",
+    "الأسئلة الأكثر تكرارًا في الدرس الأول",
+    "الوقود الأحفوري والتغير المناخي",
+    "تأثير التغيرات المناخية والأوزون والهطل الحمضي",
+    "التجارب الاستهلالية وحل أسئلة الدرس الثاني",
+    "الأسئلة الأكثر تكرارًا في الدرس الثاني",
+    "مصادر الطاقة المتجددة",
+    "التكيف مع التغير المناخي",
+    "حل أسئلة الوحدة الأولى",
+    "حل كتاب الأنشطة والتمارين",
+    "حل ورقة عمل الوحدة الأولى",
+
+    // الوحدة الثانية: 13 حصة
+
+    "الخرائط الجيولوجية",
+    "رسم مقطع عرضي جيولوجي",
+    "الميل واتجاه الميل والمضرب",
+    "حل أسئلة الميل واتجاه الميل والمضرب",
+    "رسم مقطع جيولوجي وحل التجربة والنشاط",
+    "الأسئلة الأكثر تكرارًا في الدرس الأول",
+    "الاستكشاف الجيوفيزيائي",
+    "الاستكشاف الجيوكيميائي",
+    "تعدين الخامات المعدنية",
+    "إدارة تأثير استخراج الصخور والمعادن",
+    "حل أسئلة الوحدة الثانية",
+    "حل التمارين والأنشطة",
+    "حل ورقة عمل الاستكشاف الجيولوجي",
+
+    // الوحدة الثالثة: 7 حصص
+
+    "تشوه الصخور – الجزء الأول",
+    "تشوه الصخور – الجزء الثاني",
+    "الصدوع – الجزء الأول",
+    "الصدوع – الجزء الثاني",
+    "الطيات كاملة",
+    "حل أسئلة الوحدة والتمارين والأنشطة",
+    "حل ورقة عمل الوحدة الثالثة",
+
+    // الوحدة الرابعة: 12 حصة
+
+    "انجراف القارات – الجزء الأول",
+    "انجراف القارات – الجزء الثاني",
+    "توسع قاع المحيط – الجزء الأول",
+    "توسع قاع المحيط – الجزء الثاني",
+    "بنك أسئلة الدرسين الأول والثاني",
+    "بنية الأرض",
+    "الحدود التباعدية والتقاربية (محيطية – قارية)",
+    "الحدود التقاربية وأدلة حدود الطرح",
+    "الحدود التحويلية وأسباب حركة الصفائح والبراكين والزلازل",
+    "حل بنك أسئلة الدرس الثالث",
+    "حل أسئلة الوحدة والتمارين والأنشطة",
+    "حل ورقة عمل الصفائح التكتونية"
+
+];
+
+const videos = videoNames.map((title, index) => {
+
+    const number = index + 1;
+
+    let unit;
+
+    if (number <= 17) {
+
+        unit = unitNames[0];
+
+    } else if (number <= 30) {
+
+        unit = unitNames[1];
+
+    } else if (number <= 37) {
+
+        unit = unitNames[2];
+
+    } else {
+
+        unit = unitNames[3];
+
+    }
+
+    return {
+
+        id: "v" + number,
+
+        title,
+
+        unit
+
+    };
+
+});
+
+/* ==========================================
+   أوراق العمل والاختبارات
+========================================== */
+
+const extraTasks = [
+
+    {
+
+        id: "e31-0",
+
+        title: "ورقة عمل تشوه الصخور",
+
+        unit: "نشاط إضافي"
+
+    },
+
+    {
+
+        id: "e33-0",
+
+        title: "ورقة عمل الصدوع",
+
+        unit: "نشاط إضافي"
+
+    },
+
+    {
+
+        id: "e34-0",
+
+        title: "ورقة عمل الطيات",
+
+        unit: "نشاط إضافي"
+
+    },
+
+    {
+
+        id: "e36-0",
+
+        title: "اختبار التراكيب الجيولوجية",
+
+        unit: "نشاط إضافي"
+
+    }
+
+];
+
+/* ==========================================
+   أيام المراجعة
+========================================== */
+
+const reviewNames = [
+
+    "مراجعة وحدة الوقود الأحفوري + امتحان الوحدة",
+
+    "مراجعة وحدة الاستكشاف الجيولوجي + امتحان الوحدة",
+
+    "مراجعة وحدة التراكيب الجيولوجية + امتحان الوحدة",
+
+    "مراجعة وحدة الصفائح التكتونية + امتحان الوحدة",
+
+    "حل امتحان شامل للفصل الأول + تصحيح الأخطاء",
+
+    "حل امتحان شامل آخر + مراجعة نقاط الضعف"
+
+];
+
+const reviews = reviewNames.map((title, index) => ({
+
+    id: "r" + index,
+
+    title,
+
+    unit: "مراجعة"
+
+}));
+
+const tasks = [
+
+    ...videos,
+
+    ...extraTasks,
+
+    ...reviews
+
+];
+
+/* ==========================================
+   تقسيم الوحدات والدروس
+========================================== */
+
+const groups = [
+
+    [
+
+        "الوقود الأحفوري",
+
+        [
+
+            ["الدرس الأول", 1, 8],
+
+            ["الدرس الثاني", 9, 12],
+
+            ["الدرس الثالث", 13, 14],
+
+            ["حل أسئلة الوحدة", 15, 17]
+
+        ]
+
+    ],
+
+    [
+
+        "الاستكشاف الجيولوجي",
+
+        [
+
+            ["الدرس الأول", 18, 23],
+
+            ["الدرس الثاني", 24, 25],
+
+            ["الدرس الثالث", 26, 27],
+
+            ["حل أسئلة الوحدة", 28, 30]
+
+        ]
+
+    ],
+
+    [
+
+        "التراكيب الجيولوجية",
+
+        [
+
+            ["تشوه الصخور", 31, 32, "e31-0"],
+
+            ["الصدوع", 33, 34, "e33-0"],
+
+            ["الطيات", 35, 35, "e34-0"],
+
+            ["حل أسئلة الوحدة", 36, 37, "e36-0"]
+
+        ]
+
+    ],
+
+    [
+
+        "الصفائح التكتونية",
+
+        [
+
+            ["انجراف القارات", 38, 39],
+
+            ["توسع قاع المحيط", 40, 41],
+
+            ["بنك أسئلة الدرسين", 42, 42],
+
+            ["حدود الصفائح", 43, 46],
+
+            ["حل بنك أسئلة الدرس الثالث", 47, 47],
+
+            ["حل أسئلة الوحدة", 48, 49]
+
+        ]
+
+    ]
+
+];
+
+/* ==========================================
+   حفظ إنجاز الطالب
+========================================== */
+
+const STORAGE_KEY = "geocode-smart-2009-v1";
+
+const defaultStart = "2026-12-19";
+
+const deadline = "2027-01-19";
+
+const $ = selector => document.querySelector(selector);
+
+let state = {
+
+    start: defaultStart,
+
+    done: {},
+
+    log: {}
+
+};
+
+let storageError = false;
+
+try {
+
+    const saved = localStorage.getItem(STORAGE_KEY);
+
+    if (saved) {
+
+        const parsed = JSON.parse(saved);
+
+        if (
+
+            parsed &&
+
+            parsed.done &&
+
+            parsed.log &&
+
+            parsed.start
+
+        ) {
+
+            state = parsed;
+
+        }
+
+    }
+
+} catch (error) {
+
+    storageError = true;
+
+}
+
+function save() {
+
+    try {
+
+        localStorage.setItem(
+
+            STORAGE_KEY,
+
+            JSON.stringify(state)
+
+        );
+
+        storageError = false;
+
+    } catch (error) {
+
+        storageError = true;
+
+    }
+
+}
+
+/* ==========================================
+   حساب التواريخ
+========================================== */
+
+function iso(d) {
+
+    return d.getFullYear()
+
+        + "-"
+
+        + String(d.getMonth() + 1).padStart(2, "0")
+
+        + "-"
+
+        + String(d.getDate()).padStart(2, "0");
+
+}
+
+function date(s) {
+
+    return new Date(s + "T12:00:00");
+
+}
+
+function add(s, n = 1) {
+
+    const d = date(s);
+
+    d.setDate(d.getDate() + n);
+
+    return iso(d);
+
+}
+
+function today() {
+
+    return iso(new Date());
+
+}
+
+function studyDay(s) {
+
+    const allowed = selectedMode === "partial"
+
+        ? preferences().days
+
+        : [6, 0, 1, 2, 3, 4];
+
+    while (!allowed.includes(date(s).getDay())) {
+
+        s = add(s);
+
+    }
+
+    return s;
+
+}
+
+function fmt(s) {
+
+    if (!s) return "—";
+
+    return date(s).toLocaleDateString(
+
+        "ar-JO-u-nu-latn",
+
+        {
+
+            weekday: "long",
+
+            day: "numeric",
+
+            month: "numeric"
+
+        }
+
+    );
+
+}
+
+/* ==========================================
+   تحديث الإنجاز
+========================================== */
+
+function checked(task) {
+
+    return Boolean(state.done[task.id]);
+
+}
+
+function mark(list, on, mode) {
+
+    for (const task of list) {
+
+        if (on) {
+
+            if (!checked(task)) {
+
+                state.done[task.id] = true;
+
+                state.log[task.id] =
+
+                    mode === "daily"
+
+                        ? today()
+
+                        : null;
+
+            }
+
+        } else {
+
+            delete state.done[task.id];
+
+            delete state.log[task.id];
+
+        }
+
+    }
+
+    save();
+
+    render();
+
+}
+
+/* ==========================================
+   أدوات بناء الواجهة
+========================================== */
+
+function el(tag, text, className) {
+
+    const node = document.createElement(tag);
+
+    if (text) {
+
+        node.textContent = text;
+
+    }
+
+    if (className) {
+
+        node.className = className;
+
+    }
+
+    return node;
+
+}
+
+function button(text, fn) {
+
+    const btn = el("button", text, "secondary");
+
+    btn.type = "button";
+
+    btn.onclick = fn;
+
+    return btn;
+
+}
+
+function item(task, mode) {
+
+    const label = el("label");
+
+    const checkbox = el("input");
+
+    checkbox.type = "checkbox";
+
+    checkbox.checked = checked(task);
+
+    checkbox.onchange = () => {
+
+        mark([task], checkbox.checked, mode);
+
+    };
+
+    const text = el("span", task.title);
+
+    if (task.id.startsWith("e")) {
+
+        text.append(
+
+            el(
+
+                "small",
+
+                "نشاط إضافي خارج عدد الحصص",
+
+                "extra"
+
+            )
+
+        );
+
+    }
+
+    label.append(checkbox, text);
+
+    return label;
+
+}
+
+function detail(id, title) {
+
+    const node = el("details");
+
+    node.dataset.id = id;
+
+    node.append(el("summary", title));
+
+    return node;
+
+}
+
+function groupTasks(group) {
+
+    return tasks.filter(task => {
+
+        const isVideo = task.id.startsWith("v");
+
+        const number = Number(task.id.slice(1));
+
+        return (
+
+            isVideo &&
+
+            number >= group[1] &&
+
+            number <= group[2]
+
+        ) || task.id === group[3];
+
+    });
+
+}
+
+function bulk(node, list) {
+
+    const actions = el("div", "", "actions");
+
+    actions.append(
+
+        button(
+
+            "✓ تحديد الكل",
+
+            () => mark(list, true, "prior")
+
+        ),
+
+        button(
+
+            "إلغاء التحديد",
+
+            () => mark(list, false, "prior")
+
+        )
+
+    );
+
+    node.append(actions);
+
+}
+
+/* ==========================================
+   قائمة تحديد الحصص المنجزة
+========================================== */
+
+function catalog() {
+
+    const root = $("#catalog");
+
+    const opened = new Set(
+
+        [...root.querySelectorAll("details[open]")]
+
+            .map(node => node.dataset.id)
+
+    );
+
+    root.replaceChildren();
+
+    groups.forEach(([name, lessons], index) => {
+
+        const unitTasks = lessons.flatMap(groupTasks);
+
+        const unitVideos = unitTasks.filter(
+
+            task => task.id.startsWith("v")
+
+        );
+
+        const completed = unitVideos.filter(checked).length;
+
+        const unit = detail(
+
+            "u" + index,
+
+            name
+
+            + " • "
+
+            + completed
+
+            + "/"
+
+            + unitVideos.length
+
+            + " حصة"
+
+        );
+
+        unit.open = opened.has(unit.dataset.id);
+
+        bulk(unit, unitTasks);
+
+        lessons.forEach((lesson, lessonIndex) => {
+
+            const lessonTasks = groupTasks(lesson);
+
+            const completedTasks =
+
+                lessonTasks.filter(checked).length;
+
+            const lessonNode = detail(
+
+                "u" + index + "g" + lessonIndex,
+
+                lesson[0]
+
+                + " • "
+
+                + completedTasks
+
+                + "/"
+
+                + lessonTasks.length
+
+                + " مهمة"
+
+            );
+
+            lessonNode.open =
+
+                opened.has(lessonNode.dataset.id);
+
+            bulk(lessonNode, lessonTasks);
+
+            lessonTasks.forEach(task => {
+
+                lessonNode.append(
+
+                    item(task, "prior")
+
+                );
+
+            });
+
+            unit.append(lessonNode);
+
+        });
+
+        root.append(unit);
+
+    });
+
+}
+
+/* ==========================================
+   محرك الخطة الذكية
+========================================== */
+
+const light = new Set([
+
+    "v8",
+
+    "v12",
+
+    "v23"
+
+]);
+
+const extras = {
+
+    "v32": "e31-0",
+
+    "v34": "e33-0",
+
+    "v35": "e34-0",
+
+    "v37": "e36-0"
+
+};
+
+function plan() {
+
+    let day = studyDay(
+
+        state.start > today()
+
+            ? state.start
+
+            : today()
+
+    );
+
+    const pending = videos.filter(
+
+        task => !checked(task)
+
+    );
+
+    const rows = [];
+
+    const completedToday = videos.filter(
+
+        task =>
+
+            checked(task) &&
+
+            state.log[task.id] === day
+
+    );
+
+    while (
+
+        pending.length ||
+
+        (!rows.length && completedToday.length)
+
+    ) {
+
+        const doneNow = rows.length
+
+            ? []
+
+            : completedToday;
+
+        const candidates = [
+
+            ...doneNow,
+
+            ...pending.slice(
+
+                0,
+
+                Math.max(0, 3 - doneNow.length)
+
+            )
+
+        ];
+
+        const capacity = selectedMode === "partial"
+
+            ? preferences().limit
+
+            : candidates.some(task => light.has(task.id))
+
+                ? 3
+
+                : 2;
+
+        const take = pending.splice(
+
+            0,
+
+            Math.max(0, capacity - doneNow.length)
+
+        );
+
+        if (doneNow.length || take.length) {
+
+            rows.push({
+
+                day,
+
+                tasks: [...doneNow, ...take]
+
+            });
+
+        }
+
+        day = studyDay(add(day));
+
+    }
+
+    let finish = rows.length
+
+        ? rows[rows.length - 1].day
+
+        : null;
+
+    if (!finish) {
+
+        const loggedDates = videos
+
+            .map(task => state.log[task.id])
+
+            .filter(Boolean)
+
+            .sort();
+
+        if (loggedDates.length) {
+
+            finish = loggedDates[loggedDates.length - 1];
+
+        }
+
+    }
+
+    return {
+
+        rows,
+
+        finish
+
+    };
+
+}
+
+/* ==========================================
+   تحديث الجدول ولوحة الإنجاز
+========================================== */
+
+function render() {
+
+    catalog();
+
+    const prefs = preferences();
+
+    $("#scheduleRules").textContent =
+
+        selectedMode === "partial"
+
+        ? "جدولك: "
+
+            + prefs.limit
+
+            + " حصة كحد أقصى باليوم، "
+
+            + prefs.days.length
+
+            + " أيام بالأسبوع ("
+
+            + dayOrder
+
+                .filter(d => prefs.days.includes(d))
+
+                .map(d => dayNames[d])
+
+                .join("، ")
+
+            + "). الأنشطة المستقلة تُنفذ بالإضافة للحصص."
+
+        : "الدراسة من السبت إلى الخميس، بمعدل حصتين يوميًا، وثلاث عند وجود حصة الأسئلة الأكثر تكرارًا. الجمعة راحة أو تعويض.";
+
+    syncPreferences();
+
+    const { rows, finish } = plan();
+
+    const completed = videos.filter(checked).length;
+
+    const remaining = videos.length - completed;
+
+    const percent = Math.round(
+
+        completed / videos.length * 100
+
+    );
+
+    $("#count").textContent =
+
+        completed + " / " + videos.length;
+
+    $("#left").textContent = remaining;
+
+    $("#bar").value = completed;
+
+    $("#percent").textContent = percent + "%";
+
+    $("#extraProgress").textContent =
+
+        "الأنشطة الإضافية: "
+
+        + extraTasks.filter(checked).length
+
+        + "/4"
+
+        + " · أيام المراجعة: "
+
+        + reviews.filter(checked).length
+
+        + "/6";
+
+    $("#finish").textContent = finish
+
+        ? fmt(finish)
+
+        : completed === videos.length
+
+            ? "منتهية"
+
+            : "—";
+
+    /* عرض جدول الدراسة */
+
+    const root = $("#schedule");
+
+    root.replaceChildren();
+
+    let lastWeek = "";
+
+    let weekNode;
+
+    const assigned = new Set();
+
+    rows.forEach((row, index) => {
+
+        const d = date(row.day);
+
+        const weekStart = add(
+
+            row.day,
+
+            -((d.getDay() + 1) % 7)
+
+        );
+
+        if (weekStart !== lastWeek) {
+
+            weekNode = el(
+
+                "section",
+
+                "",
+
+                "week"
+
+            );
+
+            weekNode.append(
+
+                el(
+
+                    "h2",
+
+                    "أسبوع " + fmt(weekStart)
+
+                )
+
+            );
+
+            root.append(weekNode);
+
+            lastWeek = weekStart;
+
+        }
+
+        const dayNode = el(
+
+            "div",
+
+            "",
+
+            "day" + (index === 0 ? " next" : "")
+
+        );
+
+        if (index === 0) {
+
+            dayNode.append(
+
+                el(
+
+                    "div",
+
+                    "مهمتك الدراسية القادمة",
+
+                    "today-tag"
+
+                )
+
+            );
+
+        }
+
+        dayNode.append(
+
+            el("h3", fmt(row.day)),
+
+            el(
+
+                "div",
+
+                row.tasks.length + " حصص",
+
+                "pill"
+
+            )
+
+        );
+
+        row.tasks.forEach(task => {
+
+            dayNode.append(
+
+                item(task, "daily")
+
+            );
+
+            const extra = extraTasks.find(
+
+                entry => entry.id === extras[task.id]
+
+            );
+
+            if (extra && !checked(extra)) {
+
+                dayNode.append(
+
+                    item(extra, "daily")
+
+                );
+
+                assigned.add(extra.id);
+
+            }
+
+        });
+
+        weekNode.append(dayNode);
+
+    });
+
+    /* عرض الأنشطة المتبقية */
+
+    const outstanding = extraTasks.filter(
+
+        task =>
+
+            !checked(task) &&
+
+            !assigned.has(task.id)
+
+    );
+
+    if (outstanding.length) {
+
+        const extraNode = el(
+
+            "div",
+
+            "",
+
+            "day"
+
+        );
+
+        extraNode.append(
+
+            el(
+
+                "h3",
+
+                "الأنشطة الإضافية المتبقية"
+
+            ),
+
+            el(
+
+                "p",
+
+                "هاي الأنشطة خارج عدد حصص الفيديو.",
+
+                "muted"
+
+            )
+
+        );
+
+        outstanding.forEach(task => {
+
+            extraNode.append(
+
+                item(task, "daily")
+
+            );
+
+        });
+
+        root.append(extraNode);
+
+    }
+
+    if (!rows.length) {
+
+        root.prepend(
+
+            el(
+
+                "div",
+
+                "🎉 أحسنت! أنجزت جميع حصص علوم الأرض.",
+
+                "success-message"
+
+            )
+
+        );
+
+    }
+
+    /* ======================================
+       جدول المراجعة
+    ====================================== */
+
+    const reviewStart = finish
+
+        ? add(finish)
+
+        : state.start > today()
+
+            ? state.start
+
+            : today();
+
+    const actualReviewStart =
+
+        reviewStart < today()
+
+            ? today()
+
+            : reviewStart;
+
+    const reviewRoot = $("#review");
+
+    reviewRoot.replaceChildren();
+
+    let reviewDay = actualReviewStart;
+
+    reviews.forEach((task, index) => {
+
+        const node = el(
+
+            "div",
+
+            "",
+
+            "day"
+
+        );
+
+        node.append(
+
+            el(
+
+                "div",
+
+                "اليوم " + (index + 1),
+
+                "pill"
+
+            )
+
+        );
+
+        if (!checked(task)) {
+
+            node.append(
+
+                el("h3", fmt(reviewDay))
+
+            );
+
+            reviewDay = add(reviewDay);
+
+        } else {
+
+            node.append(
+
+                el(
+
+                    "h3",
+
+                    "✓ تمت المراجعة"
+
+                )
+
+            );
+
+        }
+
+        node.append(
+
+            item(task, "daily")
+
+        );
+
+        reviewRoot.append(node);
+
+    });
+
+    const remainingReviews =
+
+        reviews.filter(task => !checked(task)).length;
+
+    const reviewEnd = remainingReviews
+
+        ? add(reviewDay, -1)
+
+        : null;
+
+    $("#end").textContent = reviewEnd
+
+        ? fmt(reviewEnd)
+
+        : "مكتملة ✓";
+
+    /* تنبيه تجاوز موعد الختم والمراجعة */
+
+    $("#warning").textContent =
+
+        reviewEnd && reviewEnd > deadline
+
+        ? selectedMode === "partial"
+
+            ? "تنبيه: حسب إعداداتك الحالية رح تتجاوز نهاية المراجعة 19/1. جرّب زيادة عدد الحصص أو أيام الدراسة لتلحق الموعد."
+
+            : "تنبيه: حسب تقدمك الحالي، رح تتجاوز مراجعتك تاريخ 19/1. حاول تعوض الحصص أو تستغل يوم الجمعة للدراسة."
+
+        : "";
+
+    $("#notice").textContent = storageError
+
+        ? "تعذر حفظ إنجازك على هذا المتصفح."
+
+        : "✓ تقدمك محفوظ تلقائيًا على هذا المتصفح.";
+
+}
+
+/* ==========================================
+   تحديد تاريخ البداية
+========================================== */
+
+$("#start").value = state.start;
+
+$("#start").onchange = event => {
+
+    if (event.target.value) {
+
+        state.start = event.target.value;
+
+        save();
+
+        render();
+
+    }
+
+};
+
+/* ==========================================
+   إعدادات الخطة الشخصية
+========================================== */
+
+let selectedMode = null;
+
+const dayOrder = [
+
+    6, 0, 1, 2, 3, 4, 5
+
+];
+
+const dayNames = [
+
+    "الأحد",
+
+    "الاثنين",
+
+    "الثلاثاء",
+
+    "الأربعاء",
+
+    "الخميس",
+
+    "الجمعة",
+
+    "السبت"
+
+];
+
+const defaultDays = {
+
+    1: [6],
+
+    2: [6, 2],
+
+    3: [6, 1, 3],
+
+    4: [6, 0, 2, 4],
+
+    5: [6, 0, 1, 2, 3],
+
+    6: [6, 0, 1, 2, 3, 4],
+
+    7: dayOrder
+
+};
+
+function preferences() {
+
+    const raw = state.custom || {};
+
+    const limit = [1, 2, 3, 4].includes(Number(raw.limit))
+
+        ? Number(raw.limit)
+
+        : 2;
+
+    const days = Array.isArray(raw.days)
+
+        ? dayOrder.filter(d => raw.days.includes(d))
+
+        : defaultDays[6];
+
+    return {
+
+        limit,
+
+        days: days.length
+
+            ? days
+
+            : [...defaultDays[6]]
+
+    };
+
+}
+
+function syncPreferences() {
+
+    const { limit, days } = preferences();
+
+    $("#dailyLimit").value = String(limit);
+
+    $("#weeklyDays").value = String(days.length);
+
+    $("#customSummary").textContent =
+
+        "✓ خطتك: حتى "
+
+        + limit * days.length
+
+        + " حصة بالأسبوع، والمراجعة 6 أيام بعد الختم.";
+
+    const root = $("#dayChoices");
+
+    root.replaceChildren();
+
+    dayOrder.forEach(d => {
+
+        const btn = el(
+
+            "button",
+
+            dayNames[d],
+
+            "day-choice"
+
+        );
+
+        btn.type = "button";
+
+        btn.setAttribute(
+
+            "aria-pressed",
+
+            String(days.includes(d))
+
+        );
+
+        btn.onclick = () => {
+
+            const next = days.includes(d)
+
+                ? days.filter(x => x !== d)
+
+                : [...days, d];
+
+            if (!next.length) return;
+
+            state.custom = {
+
+                limit,
+
+                days: next
+
+            };
+
+            save();
+
+            render();
+
+        };
+
+        root.append(btn);
+
+    });
+
+}
+
+/* تحديد عدد الحصص اليومية */
+
+$("#dailyLimit").onchange = () => {
+
+    state.custom = {
+
+        ...preferences(),
+
+        limit: Number($("#dailyLimit").value)
+
+    };
+
+    save();
+
+    render();
+
+};
+
+/* تحديد عدد أيام الدراسة الأسبوعية */
+
+$("#weeklyDays").onchange = () => {
+
+    state.custom = {
+
+        ...preferences(),
+
+        days: [
+
+            ...defaultDays[Number($("#weeklyDays").value)]
+
+        ]
+
+    };
+
+    save();
+
+    render();
+
+};
+
+$("#showCustomPlan").onclick = () => {
+
+    $("#dashboard").scrollIntoView({
+
+        behavior: "smooth"
+
+    });
+
+};
+
+/* ==========================================
+   التحكم بظهور الصفحة
+========================================== */
+
+function setMode(mode) {
+
+    selectedMode = mode;
+
+    const chosen = mode !== null;
+
+    for (const id of [
+
+        "dashboard",
+
+        "schedulePanel",
+
+        "reviewPanel",
+
+        "dateWrap",
+
+        "reset"
+
+    ]) {
+
+        $("#" + id).classList.toggle(
+
+            "hide",
+
+            !chosen
+
+        );
+
+    }
+
+    $("#edit").classList.toggle(
+
+        "hide",
+
+        mode !== "partial"
+
+    );
+
+    $("#customPlan").classList.toggle(
+
+        "hide",
+
+        mode !== "partial"
+
+    );
+
+    $("#catalogWrap").classList.add("hide");
+
+    $("#fresh").classList.toggle(
+
+        "primary",
+
+        mode === "fresh"
+
+    );
+
+    $("#partial").classList.toggle(
+
+        "primary",
+
+        mode === "partial"
+
+    );
+
+    $("#fresh").setAttribute(
+
+        "aria-pressed",
+
+        String(mode === "fresh")
+
+    );
+
+    $("#partial").setAttribute(
+
+        "aria-pressed",
+
+        String(mode === "partial")
+
+    );
+
+}
+
+function openCatalog() {
+
+    if (selectedMode !== "partial") return;
+
+    $("#catalogWrap").classList.remove("hide");
+
+    $("#catalogWrap").scrollIntoView({
+
+        block: "start",
+
+        behavior: "smooth"
+
+    });
+
+}
+
+/* الطالب الذي درس جزءاً من المادة */
+
+$("#partial").onclick = () => {
+
+    setMode("partial");
+
+    render();
+
+    $("#catalogWrap").classList.remove("hide");
+
+    $("#customPlan").scrollIntoView({
+
+        block: "start",
+
+        behavior: "smooth"
+
+    });
+
+};
+
+$("#edit").onclick = openCatalog;
+
+/* الطالب الذي لم يبدأ */
+
+$("#fresh").onclick = () => {
+
+    if (tasks.some(checked)) {
+
+        const proceed = confirm(
+
+            "يوجد إنجاز محفوظ مسبقًا. "
+
+            + "هل تريد عرض خطتك الحالية مع الاحتفاظ "
+
+            + "بالإنجاز؟ لإزالته استخدم إعادة ضبط الخطة."
+
+        );
+
+        if (!proceed) return;
+
+    }
+
+    setMode("fresh");
+
+    render();
+
+    $("#dashboard").scrollIntoView({
+
+        behavior: "smooth"
+
+    });
+
+};
+
+/* عرض الخطة الشخصية */
+
+$("#apply").onclick = () => {
+
+    $("#catalogWrap").classList.add("hide");
+
+    $("#dashboard").scrollIntoView({
+
+        behavior: "smooth"
+
+    });
+
+};
+
+/* ==========================================
+   إعادة ضبط الخطة
+========================================== */
+
+$("#reset").onclick = () => {
+
+    const confirmReset = confirm(
+
+        "هل أنت متأكد؟ "
+
+        + "سيتم حذف جميع علامات الإنجاز "
+
+        + "وإعادة الخطة من البداية."
+
+    );
+
+    if (!confirmReset) return;
+
+    state = {
+
+        start: defaultStart,
+
+        done: {},
+
+        log: {}
+
+    };
+
+    $("#start").value = defaultStart;
+
+    setMode(null);
+
+    save();
+
+    render();
+
+    $("#setup").scrollIntoView({
+
+        behavior: "smooth"
+
+    });
+
+};
+
+/* تشغيل الصفحة */
+
+setMode(null);
+
+render();
+
+</script>
+
+</body>
+</html>
